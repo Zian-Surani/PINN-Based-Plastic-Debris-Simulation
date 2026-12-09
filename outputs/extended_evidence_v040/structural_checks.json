@@ -1,0 +1,938 @@
+[
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "plain",
+    "season": "dry",
+    "minimum_normalized_density": 2.3551933736598585e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.547473508864641e-13,
+      "wall0": 0.0,
+      "wall1": 2.8715336952700454e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "plain",
+    "season": "normal",
+    "minimum_normalized_density": 2.3560582462778257e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 2.8701634846584057e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "plain",
+    "season": "wet",
+    "minimum_normalized_density": 2.2883918404659198e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 9.5367431640625e-07,
+      "wall0": 0.0,
+      "wall1": 2.920901920333563e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "mountain",
+    "season": "dry",
+    "minimum_normalized_density": 2.36463449709845e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 9.5367431640625e-07,
+      "wall0": 0.0,
+      "wall1": 2.6410970122014987e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "mountain",
+    "season": "normal",
+    "minimum_normalized_density": 8.365194048565172e-08,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.1920928955078125e-07,
+      "wall0": 0.0,
+      "wall1": 2.914639765094762e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "mountain",
+    "season": "wet",
+    "minimum_normalized_density": 2.3663129411488626e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 2.9935151246718306e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "urban",
+    "season": "dry",
+    "minimum_normalized_density": 1.9322946798183693e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 2.6185523438471137e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "urban",
+    "season": "normal",
+    "minimum_normalized_density": 2.3564290074773453e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 2.7454609607957536e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "urban",
+    "season": "wet",
+    "minimum_normalized_density": 1.555249582452234e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 2.6454529233888024e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "coastal",
+    "season": "dry",
+    "minimum_normalized_density": 2.363500470892177e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.4210854715202004e-14,
+      "wall0": 0.0,
+      "wall1": 3.032133975011675e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "coastal",
+    "season": "normal",
+    "minimum_normalized_density": 2.3654871483813622e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 2.2737367544323206e-13,
+      "wall0": 0.0,
+      "wall1": 2.984218099300051e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float32",
+    "terrain": "coastal",
+    "season": "wet",
+    "minimum_normalized_density": 2.3599643839133932e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 9.094947017729282e-13,
+      "wall0": 0.0,
+      "wall1": 3.021923191681708e-07
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "plain",
+    "season": "dry",
+    "minimum_normalized_density": 2.3551945338720328e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 4.022537497039324e-16
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "plain",
+    "season": "normal",
+    "minimum_normalized_density": 2.3560585470991112e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 4.0206184054994554e-16
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "plain",
+    "season": "wet",
+    "minimum_normalized_density": 2.2883898985590958e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 4.091696086940885e-16
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "mountain",
+    "season": "dry",
+    "minimum_normalized_density": 2.3646352335346998e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 3.69973490423943e-16
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "mountain",
+    "season": "normal",
+    "minimum_normalized_density": 8.36519025952279e-08,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 5.551115123125783e-17,
+      "wall0": 0.0,
+      "wall1": 4.08292420976467e-16
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "mountain",
+    "season": "wet",
+    "minimum_normalized_density": 2.366310519735628e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 4.193414734080491e-16
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "urban",
+    "season": "dry",
+    "minimum_normalized_density": 1.9322954597225254e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 3.668152852124915e-16
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "urban",
+    "season": "normal",
+    "minimum_normalized_density": 2.356425470489505e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 3.8459310658340667e-16
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "urban",
+    "season": "wet",
+    "minimum_normalized_density": 1.5552492890282805e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 3.705836686897248e-16
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "coastal",
+    "season": "dry",
+    "minimum_normalized_density": 2.363499919107358e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 2.6469779601696886e-23,
+      "wall0": 0.0,
+      "wall1": 4.2475110920513216e-16
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "coastal",
+    "season": "normal",
+    "minimum_normalized_density": 2.3654855765614496e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.235164736271502e-22,
+      "wall0": 0.0,
+      "wall1": 4.180389864088288e-16
+    }
+  },
+  {
+    "seed": 2026,
+    "precision": "torch.float64",
+    "terrain": "coastal",
+    "season": "wet",
+    "minimum_normalized_density": 2.3599637817874421e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.6940658945086007e-21,
+      "wall0": 0.0,
+      "wall1": 4.2332096452013267e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "plain",
+    "season": "dry",
+    "minimum_normalized_density": 1.7027845444772538e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 2.9650047395080037e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "plain",
+    "season": "normal",
+    "minimum_normalized_density": 1.6087402343600843e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 3.027791706244898e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "plain",
+    "season": "wet",
+    "minimum_normalized_density": 1.1185763071352994e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 3.089634503794514e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "mountain",
+    "season": "dry",
+    "minimum_normalized_density": 1.478602484894509e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 2.594229329133668e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "mountain",
+    "season": "normal",
+    "minimum_normalized_density": 4.210948034710782e-08,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 2.881120622078015e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "mountain",
+    "season": "wet",
+    "minimum_normalized_density": 1.6706047745174146e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 3.0069321610426414e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "urban",
+    "season": "dry",
+    "minimum_normalized_density": 8.983101196236021e-08,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 2.615616665480047e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "urban",
+    "season": "normal",
+    "minimum_normalized_density": 1.6731208063447411e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 9.5367431640625e-07,
+      "wall0": 0.0,
+      "wall1": 2.7557976522984973e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "urban",
+    "season": "wet",
+    "minimum_normalized_density": 7.181926520161142e-08,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 9.5367431640625e-07,
+      "wall0": 0.0,
+      "wall1": 2.632623079534824e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "coastal",
+    "season": "dry",
+    "minimum_normalized_density": 1.8379843425009312e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.1368683772161603e-13,
+      "wall0": 0.0,
+      "wall1": 3.110178568022093e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "coastal",
+    "season": "normal",
+    "minimum_normalized_density": 1.5325215940720227e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.547473508864641e-13,
+      "wall0": 0.0,
+      "wall1": 3.084582260726165e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float32",
+    "terrain": "coastal",
+    "season": "wet",
+    "minimum_normalized_density": 1.770039972370796e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.8189894035458565e-12,
+      "wall0": 0.0,
+      "wall1": 3.1065971484167676e-07
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "plain",
+    "season": "dry",
+    "minimum_normalized_density": 1.7027860095485346e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 6.938893903907228e-18,
+      "wall0": 0.0,
+      "wall1": 4.153476759466828e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "plain",
+    "season": "normal",
+    "minimum_normalized_density": 1.608741629781066e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 4.241428865416728e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "plain",
+    "season": "wet",
+    "minimum_normalized_density": 1.1185764145974977e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 4.328059681935602e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "mountain",
+    "season": "dry",
+    "minimum_normalized_density": 1.4786035501925398e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 3.634080489671472e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "mountain",
+    "season": "normal",
+    "minimum_normalized_density": 4.2109502722502605e-08,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 4.035967387076336e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "mountain",
+    "season": "wet",
+    "minimum_normalized_density": 1.6706053796196407e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 4.21220856627269e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "urban",
+    "season": "dry",
+    "minimum_normalized_density": 8.983100528143425e-08,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 3.6640409967998585e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "urban",
+    "season": "normal",
+    "minimum_normalized_density": 1.6731194235565017e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 3.8604112201847334e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "urban",
+    "season": "wet",
+    "minimum_normalized_density": 7.181924364859535e-08,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 3.687864682047801e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "coastal",
+    "season": "dry",
+    "minimum_normalized_density": 1.8379858222740178e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 2.117582368135751e-22,
+      "wall0": 0.0,
+      "wall1": 4.3568381359667395e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "coastal",
+    "season": "normal",
+    "minimum_normalized_density": 1.5325204799200736e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.470329472543003e-22,
+      "wall0": 0.0,
+      "wall1": 4.3209840029781003e-16
+    }
+  },
+  {
+    "seed": 2027,
+    "precision": "torch.float64",
+    "terrain": "coastal",
+    "season": "wet",
+    "minimum_normalized_density": 1.7700412262688523e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.470329472543003e-22,
+      "wall0": 0.0,
+      "wall1": 4.3518208474900144e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "plain",
+    "season": "dry",
+    "minimum_normalized_density": 4.672207865041855e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 2.9516507993321284e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "plain",
+    "season": "normal",
+    "minimum_normalized_density": 4.657766794480267e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 3.014023945979716e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "plain",
+    "season": "wet",
+    "minimum_normalized_density": 3.6204144748808176e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 3.080943997701979e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "mountain",
+    "season": "dry",
+    "minimum_normalized_density": 4.220082416850346e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 9.5367431640625e-07,
+      "wall0": 0.0,
+      "wall1": 2.591985435174138e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "mountain",
+    "season": "normal",
+    "minimum_normalized_density": 1.251358838771921e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.656612873077393e-10,
+      "wall0": 0.0,
+      "wall1": 2.9400246148725273e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "mountain",
+    "season": "wet",
+    "minimum_normalized_density": 4.6602502834502957e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 3.070249476877507e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "urban",
+    "season": "dry",
+    "minimum_normalized_density": 3.638356531610043e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.76837158203125e-07,
+      "wall0": 0.0,
+      "wall1": 2.6582057444102247e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "urban",
+    "season": "normal",
+    "minimum_normalized_density": 4.661152672724711e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 9.5367431640625e-07,
+      "wall0": 0.0,
+      "wall1": 2.755015771072067e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "urban",
+    "season": "wet",
+    "minimum_normalized_density": 2.73135498218835e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 9.5367431640625e-07,
+      "wall0": 0.0,
+      "wall1": 2.62078145851774e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "coastal",
+    "season": "dry",
+    "minimum_normalized_density": 4.684360987994296e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 5.684341886080802e-14,
+      "wall0": 0.0,
+      "wall1": 3.0900025649316376e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "coastal",
+    "season": "normal",
+    "minimum_normalized_density": 4.6707731371498085e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.547473508864641e-13,
+      "wall0": 0.0,
+      "wall1": 3.0644767434750975e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float32",
+    "terrain": "coastal",
+    "season": "wet",
+    "minimum_normalized_density": 4.66193512238533e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.8189894035458565e-12,
+      "wall0": 0.0,
+      "wall1": 3.089001836542593e-07
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "plain",
+    "season": "dry",
+    "minimum_normalized_density": 4.672203098957701e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 4.134768688939528e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "plain",
+    "season": "normal",
+    "minimum_normalized_density": 4.657762023186479e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 4.2221444415743487e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "plain",
+    "season": "wet",
+    "minimum_normalized_density": 3.620413368273149e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 4.3158841559496695e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "mountain",
+    "season": "dry",
+    "minimum_normalized_density": 4.220079782955044e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 3.6309379236843344e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "mountain",
+    "season": "normal",
+    "minimum_normalized_density": 1.251358173831666e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 4.118482669895194e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "mountain",
+    "season": "wet",
+    "minimum_normalized_density": 4.66024930952222e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 4.300906182379274e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "urban",
+    "season": "dry",
+    "minimum_normalized_density": 3.6383561925628686e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 8.881784197001252e-16,
+      "wall0": 0.0,
+      "wall1": 3.7237014878811825e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "urban",
+    "season": "normal",
+    "minimum_normalized_density": 4.661153817400572e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 3.859315856629128e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "urban",
+    "season": "wet",
+    "minimum_normalized_density": 2.7313540187233765e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.7763568394002505e-15,
+      "wall0": 0.0,
+      "wall1": 3.671277708338151e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "coastal",
+    "season": "dry",
+    "minimum_normalized_density": 4.68436297719659e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 1.0587911840678754e-22,
+      "wall0": 0.0,
+      "wall1": 4.328577771214941e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "coastal",
+    "season": "normal",
+    "minimum_normalized_density": 4.6707710118371995e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 4.235164736271502e-22,
+      "wall0": 0.0,
+      "wall1": 4.292819047331796e-16
+    }
+  },
+  {
+    "seed": 2028,
+    "precision": "torch.float64",
+    "terrain": "coastal",
+    "season": "wet",
+    "minimum_normalized_density": 4.6619394945444646e-07,
+    "boundary_maxima": {
+      "inlet": 0.0,
+      "outlet": 3.3881317890172014e-21,
+      "wall0": 0.0,
+      "wall1": 4.3271744948899245e-16
+    }
+  }
+]

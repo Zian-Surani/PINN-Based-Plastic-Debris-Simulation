@@ -1,0 +1,83 @@
+{
+  "sensitivity": {
+    "rows": 21,
+    "min_relative_derivative_error": 0.01606527262315826,
+    "max_relative_derivative_error": 0.03956450117749137,
+    "mean_relative_derivative_error": 0.03231431833253684,
+    "max_retention_absolute_error": 0.012858688606685098,
+    "max_reference_step_relative_change": 9.273403182871708e-06
+  },
+  "by_seed": [
+    {
+      "seed": 2026,
+      "mean_derivative_error": 0.03571146350798949,
+      "max_derivative_error": 0.03956450117749137,
+      "max_retention_error": 0.012858688606685098
+    },
+    {
+      "seed": 2027,
+      "mean_derivative_error": 0.029288855935934388,
+      "max_derivative_error": 0.03264708588080589,
+      "max_retention_error": 0.012252769587269396
+    },
+    {
+      "seed": 2028,
+      "mean_derivative_error": 0.03194263555368667,
+      "max_derivative_error": 0.03515782981052296,
+      "max_retention_error": 0.011528828466322166
+    }
+  ],
+  "structure": {
+    "torch.float32": {
+      "cases": 36,
+      "minimum_q": 4.210948034710782e-08,
+      "boundary_maxima": {
+        "inlet": 0.0,
+        "outlet": 9.5367431640625e-07,
+        "wall0": 0.0,
+        "wall1": 3.110178568022093e-07
+      }
+    },
+    "torch.float64": {
+      "cases": 36,
+      "minimum_q": 4.2109502722502605e-08,
+      "boundary_maxima": {
+        "inlet": 0.0,
+        "outlet": 1.7763568394002505e-15,
+        "wall0": 0.0,
+        "wall1": 4.3568381359667395e-16
+      }
+    }
+  },
+  "eigenmode": [
+    {
+      "nx": 50,
+      "dt_max": 0.001,
+      "relative_l2": 0.00010426613460109899,
+      "observed_order": null,
+      "relative_budget": 3.547761887100902e-13
+    },
+    {
+      "nx": 100,
+      "dt_max": 0.001,
+      "relative_l2": 2.609627764509782e-05,
+      "observed_order": 1.9983547083674114,
+      "relative_budget": 2.5742335592420797e-13
+    },
+    {
+      "nx": 200,
+      "dt_max": 0.001,
+      "relative_l2": 6.5259190726066105e-06,
+      "observed_order": 1.999591034543457,
+      "relative_budget": 3.4635142433438894e-14
+    },
+    {
+      "nx": 400,
+      "dt_max": 0.001,
+      "relative_l2": 1.6315878069404658e-06,
+      "observed_order": 1.9999044659533924,
+      "relative_budget": 8.718962496757589e-14
+    }
+  ],
+  "elapsed_s": 14.790421400000014
+}

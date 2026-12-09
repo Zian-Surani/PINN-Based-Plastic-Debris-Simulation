@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-09",
+  "release_checkout_run": true,
+  "all_summary_scientific_values_identical": true,
+  "checkpoint_hashes_unchanged": true,
+  "tests_passed": 28,
+  "comparison_excludes": "elapsed_s only"
+}

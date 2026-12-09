@@ -1,0 +1,11 @@
+{
+  "python": "3.11.9",
+  "source_sha256": {
+    "core/pinn_model.py": "4c0d8d768d68b38db67fad266cc276ec0c37109b90d998db5a035ee64ef21b1e",
+    "core/sensitivity.py": "4a2b9af08715988f914671aa442e0ba68c5cb42559a160c5fd0c8419a6d90ca7",
+    "simulation/separable_reference.py": "bfae3fa8d6c355b3675169b382c5aae2332971091acd482b1ad009e38c00ff23",
+    "config.py": "20ea950ec681a82bf615587e126d38789e172bf85cef5abd1d504d6e348ee17a",
+    "outputs/extended_evidence_v040/executed_evaluation_source.py": "70301344809a9e588f2b1c096b50064258d472b9dbdacf8f9c26336611ad21a0"
+  },
+  "note": "Executed evaluation source retained before adding output-directory CLI support; numerical core and checkpoints unchanged."
+}

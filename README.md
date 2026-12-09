@@ -1,5 +1,19 @@
 # Discretization-aware verification of a hybrid tracer surrogate
 
+## Version 0.4.0: additional evidence
+
+The expanded study adds a seven-setting, three-seed discharge-sensitivity audit, analytical reference convergence and floating-point boundary checks. All 21 derivative evaluations are retained: errors range from **1.61% to 3.96%**. The centered reference shows approximately second-order convergence against an analytical eigenmode. [Raw results and protocol](outputs/extended_evidence_v040/RESULTS.md) accompany [mathematical derivations](docs/MATHEMATICAL_PROPERTIES.md) for the implemented representation and flux balances.
+
+![Seven-setting, three-seed sensitivity results](outputs/extended_evidence_v040/figures/Fig_29_extended_sensitivity.png)
+![Analytical reference convergence and boundary precision checks](outputs/extended_evidence_v040/figures/Fig_30_structural_reference_checks.png)
+
+```powershell
+python -m scripts.extended_evidence --output outputs/new_extended_evidence
+python -m scripts.plot_extended_evidence --input outputs/new_extended_evidence
+```
+
+The additional evidence uses frozen checkpoints. It supports specific mathematical and numerical properties; it is not a theorem of exact neural conservation or accuracy for arbitrary river conditions. The current scientific test suite contains **28 tests**.
+
 **Authors:** [Vaishnavi Soni](https://github.com/Vaishnavi-Soni-12) and [Zian Rajeshkumar Surani](https://github.com/Zian-Surani). See [attribution and Git identity notes](CONTRIBUTORS.md).
 
 ## Actual project outputs
@@ -32,7 +46,7 @@ The 24 November 2026 audit reran all 72 supported evaluations: every declared ch
 
 Recreate the first 25 figures with `python docs/manuscript_page_audit/build_figure_package.py --output outputs/paper_figures`; recreate Figures 26–28 with `python -m scripts.plot_reviewer_results`. Schematic figures are identified separately from experimental outputs in the figure manifest.
 
-Version 0.3.1 provides reproducible synthetic experiments for a positive, parameter-conditioned neural approximation to a two-dimensional advection-diffusion equation. Numerical labels and physics penalties train the model. This is a verification study, not a calibrated river-plastic forecast or a new conservation theorem.
+Version 0.4.0 provides reproducible synthetic experiments for a positive, parameter-conditioned neural approximation to a two-dimensional advection-diffusion equation. Numerical labels and physics penalties train the model. This is a verification study, not a calibrated river-plastic forecast or a new conservation theorem.
 
 ## Main findings
 
@@ -55,7 +69,7 @@ python -B -m unittest discover -s tests -v
 python -m streamlit run app.py
 ```
 
-The release includes checkpoints, metadata and synthetic results. Twenty-five scientific tests cover numerical conservation, analytical convergence, positivity/boundaries, inference guards and derivatives.
+The release includes checkpoints, metadata and synthetic results. Twenty-eight scientific tests cover numerical conservation, analytical convergence, positivity/boundaries, inference guards and derivatives.
 
 ## Re-evaluate supplied checkpoints
 
@@ -95,6 +109,6 @@ Released software, synthetic outputs and checkpoints have an MIT licence. Histor
 
 Repository: https://github.com/Zian-Surani/PINN-Based-Plastic-Debris-Simulation
 
-Release: https://github.com/Zian-Surani/PINN-Based-Plastic-Debris-Simulation/releases/tag/v0.3.1
+Release: https://github.com/Zian-Surani/PINN-Based-Plastic-Debris-Simulation/releases/tag/v0.4.0
 
 Use CITATION.cff for authors and version. **Zenodo DOI pending**; no archival DOI is claimed. The contribution is the controlled verification and sensitivity study. Novelty and journal acceptance require assessment against the literature; the architecture is not claimed to be unprecedented.

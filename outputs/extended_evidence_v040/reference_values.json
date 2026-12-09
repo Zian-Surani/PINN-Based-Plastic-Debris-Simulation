@@ -1,0 +1,212 @@
+[
+  {
+    "multiplier": 0.8475,
+    "retained_fraction": 0.6029893838831907,
+    "relative_budget": 3.103175399862859e-12,
+    "minimum": -7.017009908608125e-66
+  },
+  {
+    "multiplier": 0.84875,
+    "retained_fraction": 0.6006905388602772,
+    "relative_budget": 5.29075235127888e-12,
+    "minimum": -2.9455729814115016e-66
+  },
+  {
+    "multiplier": 0.85,
+    "retained_fraction": 0.5983920358724918,
+    "relative_budget": 4.043265164831937e-12,
+    "minimum": -2.532037322417994e-65
+  },
+  {
+    "multiplier": 0.85125,
+    "retained_fraction": 0.5960939177111249,
+    "relative_budget": 1.8117294401708688e-13,
+    "minimum": -6.084564244230242e-66
+  },
+  {
+    "multiplier": 0.8525,
+    "retained_fraction": 0.5937962268375283,
+    "relative_budget": 9.441716510561183e-13,
+    "minimum": -2.7483025626541666e-65
+  },
+  {
+    "multiplier": 0.8975,
+    "retained_fraction": 0.5116999075052335,
+    "relative_budget": 1.6966516516400849e-12,
+    "minimum": -1.7749863873859367e-62
+  },
+  {
+    "multiplier": 0.89875,
+    "retained_fraction": 0.5094454711282573,
+    "relative_budget": 8.020906161033768e-12,
+    "minimum": -1.579598969612017e-62
+  },
+  {
+    "multiplier": 0.9,
+    "retained_fraction": 0.507192889093073,
+    "relative_budget": 2.7009526246706783e-12,
+    "minimum": -7.315291944301615e-62
+  },
+  {
+    "multiplier": 0.90125,
+    "retained_fraction": 0.5049421948997952,
+    "relative_budget": 6.623959145553666e-12,
+    "minimum": -4.596650194139002e-62
+  },
+  {
+    "multiplier": 0.9025,
+    "retained_fraction": 0.5026934219184407,
+    "relative_budget": 4.281113527211388e-12,
+    "minimum": -1.9000044510325867e-62
+  },
+  {
+    "multiplier": 0.9475,
+    "retained_fraction": 0.42328650422910274,
+    "relative_budget": 3.3856105179622864e-12,
+    "minimum": -4.93937368115799e-59
+  },
+  {
+    "multiplier": 0.94875,
+    "retained_fraction": 0.4211309757223461,
+    "relative_budget": 3.700700724758035e-12,
+    "minimum": -2.5378032871162042e-59
+  },
+  {
+    "multiplier": 0.95,
+    "retained_fraction": 0.41897853721218226,
+    "relative_budget": 8.68813754064609e-12,
+    "minimum": -4.977121066027244e-59
+  },
+  {
+    "multiplier": 0.95125,
+    "retained_fraction": 0.41682921745121787,
+    "relative_budget": 1.6660375059872843e-12,
+    "minimum": -1.1619022315339713e-58
+  },
+  {
+    "multiplier": 0.9525,
+    "retained_fraction": 0.41468304509640264,
+    "relative_budget": 3.685943136597198e-12,
+    "minimum": -3.924817142832112e-59
+  },
+  {
+    "multiplier": 0.9975,
+    "retained_fraction": 0.33975366313810307,
+    "relative_budget": 9.75539375678834e-12,
+    "minimum": -3.753740513449549e-56
+  },
+  {
+    "multiplier": 0.99875,
+    "retained_fraction": 0.3377435494854449,
+    "relative_budget": 8.781392938173084e-12,
+    "minimum": -2.9070555062549404e-56
+  },
+  {
+    "multiplier": 1.0,
+    "retained_fraction": 0.3357376317790805,
+    "relative_budget": 2.770815675006557e-12,
+    "minimum": -2.3160584023442344e-56
+  },
+  {
+    "multiplier": 1.00125,
+    "retained_fraction": 0.3337359368859558,
+    "relative_budget": 1.0780575147110331e-11,
+    "minimum": -9.412197737929841e-57
+  },
+  {
+    "multiplier": 1.0025,
+    "retained_fraction": 0.3317384916594858,
+    "relative_budget": 2.5971785206886208e-12,
+    "minimum": -3.4847201847243496e-56
+  },
+  {
+    "multiplier": 1.0475,
+    "retained_fraction": 0.26288604922470754,
+    "relative_budget": 1.1872008688537358e-12,
+    "minimum": -7.771771238393369e-54
+  },
+  {
+    "multiplier": 1.04875,
+    "retained_fraction": 0.2610645908527023,
+    "relative_budget": 2.9496336847426588e-12,
+    "minimum": -2.0230856074093488e-54
+  },
+  {
+    "multiplier": 1.05,
+    "retained_fraction": 0.2592483929823606,
+    "relative_budget": 1.8525483010412696e-14,
+    "minimum": -6.896587273042283e-54
+  },
+  {
+    "multiplier": 1.05125,
+    "retained_fraction": 0.25743748201676836,
+    "relative_budget": 2.6361134341342337e-12,
+    "minimum": -1.354938536439446e-53
+  },
+  {
+    "multiplier": 1.0525,
+    "retained_fraction": 0.25563188433901973,
+    "relative_budget": 5.169865724855001e-13,
+    "minimum": -7.064936118060975e-54
+  },
+  {
+    "multiplier": 1.0975,
+    "retained_fraction": 0.19438973917264568,
+    "relative_budget": 1.1669484340372676e-12,
+    "minimum": -2.3394543822985592e-52
+  },
+  {
+    "multiplier": 1.09875,
+    "retained_fraction": 0.19279904481033247,
+    "relative_budget": 5.735363943528785e-12,
+    "minimum": -5.305547870377798e-52
+  },
+  {
+    "multiplier": 1.1,
+    "retained_fraction": 0.1912146425940783,
+    "relative_budget": 3.0256195642090977e-12,
+    "minimum": -9.854534572779203e-52
+  },
+  {
+    "multiplier": 1.10125,
+    "retained_fraction": 0.18963655710180258,
+    "relative_budget": 6.6688598925111065e-12,
+    "minimum": -1.373870057973003e-51
+  },
+  {
+    "multiplier": 1.1025,
+    "retained_fraction": 0.18806481280728904,
+    "relative_budget": 1.877353608800975e-12,
+    "minimum": -9.936985802868852e-52
+  },
+  {
+    "multiplier": 1.1475,
+    "retained_fraction": 0.13590060863596604,
+    "relative_budget": 4.7638750548132445e-12,
+    "minimum": -2.216694645578584e-50
+  },
+  {
+    "multiplier": 1.14875,
+    "retained_fraction": 0.13457937106879447,
+    "relative_budget": 1.2997667274848027e-11,
+    "minimum": -9.118542526401357e-50
+  },
+  {
+    "multiplier": 1.15,
+    "retained_fraction": 0.13326528502608628,
+    "relative_budget": 1.039467991626631e-12,
+    "minimum": -3.673538032903723e-50
+  },
+  {
+    "multiplier": 1.15125,
+    "retained_fraction": 0.13195836729792612,
+    "relative_budget": 2.2495902208152844e-12,
+    "minimum": -6.499754682257959e-50
+  },
+  {
+    "multiplier": 1.1525,
+    "retained_fraction": 0.1306586343694315,
+    "relative_budget": 5.2161794323810325e-12,
+    "minimum": -6.063792496477964e-50
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "discharge_multipliers": [
+    0.85,
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1,
+    1.15
+  ],
+  "reference_grid": 12800,
+  "reference_dt_max_s": 0.1,
+  "finite_difference_steps": [
+    0.0025,
+    0.00125
+  ],
+  "model_policy": "Frozen original full hybrid, no retraining or selection. Include all 21 model/setting results.",
+  "structural_sample_seed": 20261124,
+  "structural_interior_points_per_case": 1024,
+  "structural_points_per_boundary": 256,
+  "structural_precisions": [
+    "float32",
+    "float64"
+  ],
+  "scope": "Plain terrain, fixed pulse and 300 s for sensitivities; twelve supported configurations for structural checks. Three training seeds are replication units; 21 rows are not 21 independent models.",
+  "reference_solver_eigenmode": "u=0.2, D=0.5, L=10, T=2; nx=50,100,200,400, dt<=0.001; exact cell-average comparison.",
+  "checkpoints_sha256": {
+    "2026": "80d8d3c1c8bbde03edf9300bbe59e0b5bdef2dd5e1ade83702264fcfbcc8c813",
+    "2027": "5b42648daff1d022fb82fd65833c651ebd38a0898e14c486302a929753cbf3dc",
+    "2028": "15d0d33daaea50d97c47b3b832b5f7504d73a8ce89cbcc50b6bdd441a94b000e"
+  }
+}
