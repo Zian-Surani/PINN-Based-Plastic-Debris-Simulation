@@ -1,0 +1,45 @@
+{
+  "u": 1,
+  "D": 0.02,
+  "L": 1,
+  "T": 0.02,
+  "dt_max": 1e-05,
+  "alpha": 25.0,
+  "wavenumber": 3.0213230002828197,
+  "initial_scaling": "exp(alpha*(x-L))*sin(k*x), an exact eigenmode with fixed normalization",
+  "exact_cell_average_evaluation": "six-point Gauss quadrature",
+  "rows": [
+    {
+      "nx": 25,
+      "cell_peclet": 2.0,
+      "relative_l2": 0.04805866604473675,
+      "order": null,
+      "relative_budget": 6.601329241135905e-15,
+      "minimum": 6.166018949333601e-13
+    },
+    {
+      "nx": 50,
+      "cell_peclet": 1.0,
+      "relative_l2": 0.014366809092645632,
+      "order": 1.7420569335279974,
+      "relative_budget": 9.645275502326357e-14,
+      "minimum": 3.1334040137073636e-13
+    },
+    {
+      "nx": 100,
+      "cell_peclet": 0.5,
+      "relative_l2": 0.0037448518185436435,
+      "order": 1.9397591325023869,
+      "relative_budget": 7.518180524627008e-14,
+      "minimum": 1.6125883092201054e-13
+    },
+    {
+      "nx": 200,
+      "cell_peclet": 0.25,
+      "relative_l2": 0.0009447443042481323,
+      "order": 1.9869128124823088,
+      "relative_budget": 6.30793683041876e-14,
+      "minimum": 8.121086703558546e-14
+    }
+  ]
+}

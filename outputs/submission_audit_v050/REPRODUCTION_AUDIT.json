@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-09",
+  "release_checkout_run": true,
+  "references_regenerated_without_local_cache": true,
+  "exact_scientific_record_comparisons": {
+    "summary.json": true,
+    "derivatives.json": true,
+    "data_only_comparison.json": true
+  },
+  "accuracy_cost_errors_identical": true,
+  "runtime_values_not_expected_identical": true,
+  "tests_passed": 28,
+  "checkpoints_unchanged": true
+}

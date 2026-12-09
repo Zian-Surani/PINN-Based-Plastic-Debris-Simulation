@@ -83,3 +83,7 @@ Lmass=meanpairs(Bθ²).
 The plus sign on the inlet-gradient term accounts for outward upstream diffusive export. Outlet diffusive flux and both lateral fluxes vanish for the exact boundary construction. Adam uses four configuration/time pairs, each with 1,024 midpoint samples. Refinement evaluates six times for every one of the twelve configurations, giving 72 pairs and 73,728 spatial samples. These are training quadrature points, not additional observed concentration labels.
 
 The mass-snapshot term instead computes the midpoint-averaged neural q at these refinement pairs and compares it with the upwind teacher’s integrated mass divided by C*LW. Each difference is divided by that configuration’s numerical initial mass in the same units before squaring and averaging. Thus Lmass assesses a differentiated balance, while Lsnapshot assesses agreement with a numerical mass history. Neither term rescales the field during inference. This distinction is the basis of the controlled two-factor experiment.
+
+## Final manuscript notation
+
+The final paper denotes the boundary-layer scale by epsilon and its exponential factor by kappa, the Adam ramp by rho, the pulse coordinate by zeta, and retained fraction by F. Flux remains the vector J. These are notation changes only; the implementation and identities above use their original variable names. The paper also separates Manning roughness n from the discrete time index and depth h from the mesh spacing.

@@ -1,0 +1,18 @@
+{
+  "completed": true,
+  "checkpoints_unchanged": true,
+  "checkpoint_sha256": {
+    "outputs\\reviewer_strengthening\\ablation\\pde0_mass0_2026_final.pt": "c2b7e93ea5e58e22938240eb561f92be24a1c814c59c176d4047c635cc8bc083",
+    "outputs\\reviewer_strengthening\\ablation\\pde0_mass20_2026_final.pt": "7dc1e60d197394b0acd275e9057bfc845927439985eb7bbdf2fa831360f884fd",
+    "outputs\\reviewer_strengthening\\ablation\\pde4_mass0_2026_final.pt": "a5fcdf29959ce1daf96d04f217f8b806db9971d3243c3dbd648043b3e5d8c837",
+    "outputs\\checkpoints\\v5\\hybrid_2026_final.pt": "80d8d3c1c8bbde03edf9300bbe59e0b5bdef2dd5e1ade83702264fcfbcc8c813",
+    "outputs\\reviewer_strengthening\\ablation\\pde0_mass0_2027_final.pt": "f7980dc5938a2fd950be93c8c4bd354b6e01074bab6be73fa3cc52e57b4b92dd",
+    "outputs\\reviewer_strengthening\\ablation\\pde0_mass20_2027_final.pt": "6f8454e62a964ef11220de20dca0d5169618f8a29ab8ee397c93f673437db947",
+    "outputs\\reviewer_strengthening\\ablation\\pde4_mass0_2027_final.pt": "dcaaafbe1b8e9fabdb40ee68acf1644ab86c213f318764a18864e2dace213d63",
+    "outputs\\checkpoints\\v5\\hybrid_2027_final.pt": "5b42648daff1d022fb82fd65833c651ebd38a0898e14c486302a929753cbf3dc",
+    "outputs\\reviewer_strengthening\\ablation\\pde0_mass0_2028_final.pt": "c2681deae04cf1b0d5a721b91a482dce6e351a247c396325682422291e5e767b",
+    "outputs\\reviewer_strengthening\\ablation\\pde0_mass20_2028_final.pt": "5b85f0493af38b7ca4cf7c7f13da57afa68e3494a52842552fe0117257c8bd02",
+    "outputs\\reviewer_strengthening\\ablation\\pde4_mass0_2028_final.pt": "19074f1ba0e58106dd0181abe07f2038fa0f6fe53436620423e40b53e85e4d2f",
+    "outputs\\checkpoints\\v5\\hybrid_2028_final.pt": "15d0d33daaea50d97c47b3b832b5f7504d73a8ce89cbcc50b6bdd441a94b000e"
+  }
+}

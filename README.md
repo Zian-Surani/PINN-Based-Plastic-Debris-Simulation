@@ -1,5 +1,12 @@
 # Discretization-aware verification of a hybrid tracer surrogate
 
+## Version 0.5.0: final verification scope
+
+The [submission audit](outputs/submission_audit_v050/RESULTS.md) adds all-arm derivative and relative retained-fraction errors, paired results against both references, a refined-reference data-only comparison, and measured accuracy versus evaluation cost. The additional eigenmode check spans cell Peclet 0.25?2. These are frozen-checkpoint evaluations; the study remains a three-seed separable benchmark. Numerical mass-label effects are conditional on the upwind teacher, selected weights and optimization budget.
+
+![All-arm retained-fraction and derivative errors](outputs/submission_audit_v050/figures/Fig_11_all_arm_sensitivity.png)
+![Accuracy and cost against the same refined reference](outputs/submission_audit_v050/figures/Fig_12_accuracy_cost.png)
+
 ## Version 0.4.0: additional evidence
 
 The expanded study adds a seven-setting, three-seed discharge-sensitivity audit, analytical reference convergence and floating-point boundary checks. All 21 derivative evaluations are retained: errors range from **1.61% to 3.96%**. The centered reference shows approximately second-order convergence against an analytical eigenmode. [Raw results and protocol](outputs/extended_evidence_v040/RESULTS.md) accompany [mathematical derivations](docs/MATHEMATICAL_PROPERTIES.md) for the implemented representation and flux balances.
@@ -109,6 +116,6 @@ Released software, synthetic outputs and checkpoints have an MIT licence. Histor
 
 Repository: https://github.com/Zian-Surani/PINN-Based-Plastic-Debris-Simulation
 
-Release: https://github.com/Zian-Surani/PINN-Based-Plastic-Debris-Simulation/releases/tag/v0.4.0
+Release: https://github.com/Zian-Surani/PINN-Based-Plastic-Debris-Simulation/releases/tag/v0.5.0
 
 Use CITATION.cff for authors and version. **Zenodo DOI pending**; no archival DOI is claimed. The contribution is the controlled verification and sensitivity study. Novelty and journal acceptance require assessment against the literature; the architecture is not claimed to be unprecedented.

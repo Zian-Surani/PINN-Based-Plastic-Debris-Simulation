@@ -1,0 +1,183 @@
+[
+  {
+    "DOI": "10.1016/j.cma.2020.113028",
+    "title": [
+      "Conservative physics-informed neural networks on discrete domains for conservation laws: Applications to forward and inverse problems"
+    ],
+    "author": [
+      {
+        "given": "Ameya D.",
+        "family": "Jagtap",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3680-5500",
+        "authenticated-orcid": false,
+        "given": "Ehsan",
+        "family": "Kharazmi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "George Em",
+        "family": "Karniadakis",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Computer Methods in Applied Mechanics and Engineering"
+    ],
+    "volume": "365",
+    "article-number": "113028",
+    "page": "113028",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          6
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.cma.2020.113028"
+  },
+  {
+    "DOI": "10.1016/j.cma.2021.114333",
+    "title": [
+      "Exact imposition of boundary conditions with distance functions in physics-informed deep neural networks"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-6744-7673",
+        "authenticated-orcid": false,
+        "given": "N.",
+        "family": "Sukumar",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ankit",
+        "family": "Srivastava",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Computer Methods in Applied Mechanics and Engineering"
+    ],
+    "volume": "389",
+    "article-number": "114333",
+    "page": "114333",
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          2
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.cma.2021.114333"
+  },
+  {
+    "DOI": "10.1016/j.advwatres.2020.103610",
+    "title": [
+      "Physics-informed neural networks for multiphysics data assimilation with application to subsurface transport"
+    ],
+    "author": [
+      {
+        "given": "QiZhi",
+        "family": "He",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Barajas-Solano",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Guzel",
+        "family": "Tartakovsky",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alexandre M.",
+        "family": "Tartakovsky",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Advances in Water Resources"
+    ],
+    "volume": "141",
+    "article-number": "103610",
+    "page": "103610",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          7
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.advwatres.2020.103610"
+  }
+]

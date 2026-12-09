@@ -1,0 +1,482 @@
+[
+  {
+    "seed": 2026,
+    "terrain": "plain",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.048036256886201154,
+    "upwind": 0.018663021324523105
+  },
+  {
+    "seed": 2026,
+    "terrain": "plain",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.04969267084318987,
+    "upwind": 0.01783031647977309
+  },
+  {
+    "seed": 2026,
+    "terrain": "plain",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.051572026401059554,
+    "upwind": 0.018252767931714098
+  },
+  {
+    "seed": 2026,
+    "terrain": "mountain",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.06054243257792678,
+    "upwind": 0.02304853645061617
+  },
+  {
+    "seed": 2026,
+    "terrain": "mountain",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.05980809636435889,
+    "upwind": 0.02136784471719719
+  },
+  {
+    "seed": 2026,
+    "terrain": "mountain",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.059766991630537336,
+    "upwind": 0.020995086249009455
+  },
+  {
+    "seed": 2026,
+    "terrain": "urban",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.05617238622088156,
+    "upwind": 0.022707121293585035
+  },
+  {
+    "seed": 2026,
+    "terrain": "urban",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.05693048956562723,
+    "upwind": 0.021507358408300883
+  },
+  {
+    "seed": 2026,
+    "terrain": "urban",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.05669064325009644,
+    "upwind": 0.020738640193418752
+  },
+  {
+    "seed": 2026,
+    "terrain": "coastal",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.03442721006722882,
+    "upwind": 0.01701670988277714
+  },
+  {
+    "seed": 2026,
+    "terrain": "coastal",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.034885259192998466,
+    "upwind": 0.014523873905261563
+  },
+  {
+    "seed": 2026,
+    "terrain": "coastal",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.03596918149375771,
+    "upwind": 0.01394061110776969
+  },
+  {
+    "seed": 2026,
+    "terrain": "plain",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.04874844132735881,
+    "upwind": 0.018050956329799816
+  },
+  {
+    "seed": 2026,
+    "terrain": "plain",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.050616526916238795,
+    "upwind": 0.017897737707560084
+  },
+  {
+    "seed": 2026,
+    "terrain": "mountain",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.060074959332490845,
+    "upwind": 0.02228839450388649
+  },
+  {
+    "seed": 2026,
+    "terrain": "mountain",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.05971182674390115,
+    "upwind": 0.021218424115592837
+  },
+  {
+    "seed": 2026,
+    "terrain": "urban",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.057125257308965706,
+    "upwind": 0.022483208928530455
+  },
+  {
+    "seed": 2026,
+    "terrain": "urban",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.056747497446405934,
+    "upwind": 0.021278093705608223
+  },
+  {
+    "seed": 2026,
+    "terrain": "coastal",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.034578622714227944,
+    "upwind": 0.016076480500065212
+  },
+  {
+    "seed": 2026,
+    "terrain": "coastal",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.03535103280504027,
+    "upwind": 0.014390517959043139
+  },
+  {
+    "seed": 2027,
+    "terrain": "plain",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.04888667326306313,
+    "upwind": 0.01926012721246749
+  },
+  {
+    "seed": 2027,
+    "terrain": "plain",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.04925323717671337,
+    "upwind": 0.017243048344937652
+  },
+  {
+    "seed": 2027,
+    "terrain": "plain",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.05116183928911207,
+    "upwind": 0.017817975108787545
+  },
+  {
+    "seed": 2027,
+    "terrain": "mountain",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.06015219404201338,
+    "upwind": 0.022587058298803177
+  },
+  {
+    "seed": 2027,
+    "terrain": "mountain",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.06004425955277783,
+    "upwind": 0.021540841993796675
+  },
+  {
+    "seed": 2027,
+    "terrain": "mountain",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.06172461412605731,
+    "upwind": 0.02331491651493386
+  },
+  {
+    "seed": 2027,
+    "terrain": "urban",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.05614403067331055,
+    "upwind": 0.022887576144517776
+  },
+  {
+    "seed": 2027,
+    "terrain": "urban",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.05626127630894965,
+    "upwind": 0.02098146082560046
+  },
+  {
+    "seed": 2027,
+    "terrain": "urban",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.05642134440043537,
+    "upwind": 0.02038867336315093
+  },
+  {
+    "seed": 2027,
+    "terrain": "coastal",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.03486941751762963,
+    "upwind": 0.01784993969368201
+  },
+  {
+    "seed": 2027,
+    "terrain": "coastal",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.03597772405875367,
+    "upwind": 0.015527717911457841
+  },
+  {
+    "seed": 2027,
+    "terrain": "coastal",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.03680327228584252,
+    "upwind": 0.014407377297577253
+  },
+  {
+    "seed": 2027,
+    "terrain": "plain",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.04876714622483617,
+    "upwind": 0.017874180887818378
+  },
+  {
+    "seed": 2027,
+    "terrain": "plain",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.050067574468320435,
+    "upwind": 0.017241791258302316
+  },
+  {
+    "seed": 2027,
+    "terrain": "mountain",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.05982903715049911,
+    "upwind": 0.02194610273236983
+  },
+  {
+    "seed": 2027,
+    "terrain": "mountain",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.06069811304466326,
+    "upwind": 0.022295066859460325
+  },
+  {
+    "seed": 2027,
+    "terrain": "urban",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.056656263118156074,
+    "upwind": 0.022237665898242488
+  },
+  {
+    "seed": 2027,
+    "terrain": "urban",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.05615531358058556,
+    "upwind": 0.02069284435247141
+  },
+  {
+    "seed": 2027,
+    "terrain": "coastal",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.035498386277684604,
+    "upwind": 0.017100492379281802
+  },
+  {
+    "seed": 2027,
+    "terrain": "coastal",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.03639107857444306,
+    "upwind": 0.015197531033816363
+  },
+  {
+    "seed": 2028,
+    "terrain": "plain",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.047217504263404875,
+    "upwind": 0.01746002247312698
+  },
+  {
+    "seed": 2028,
+    "terrain": "plain",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.04993289745779837,
+    "upwind": 0.01767516494463574
+  },
+  {
+    "seed": 2028,
+    "terrain": "plain",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.052595477042047555,
+    "upwind": 0.019059417742564394
+  },
+  {
+    "seed": 2028,
+    "terrain": "mountain",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.0614311413926871,
+    "upwind": 0.023737417123064125
+  },
+  {
+    "seed": 2028,
+    "terrain": "mountain",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.06139764148946609,
+    "upwind": 0.022814892136502
+  },
+  {
+    "seed": 2028,
+    "terrain": "mountain",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.062182837733121235,
+    "upwind": 0.02363414762020431
+  },
+  {
+    "seed": 2028,
+    "terrain": "urban",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.05635658027061664,
+    "upwind": 0.023014574435006766
+  },
+  {
+    "seed": 2028,
+    "terrain": "urban",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.05738426453416398,
+    "upwind": 0.0218646456627658
+  },
+  {
+    "seed": 2028,
+    "terrain": "urban",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.057412437196206825,
+    "upwind": 0.02113567373528698
+  },
+  {
+    "seed": 2028,
+    "terrain": "coastal",
+    "season": "dry",
+    "scope": "supported",
+    "refined": 0.035058715009648515,
+    "upwind": 0.017772466453127328
+  },
+  {
+    "seed": 2028,
+    "terrain": "coastal",
+    "season": "normal",
+    "scope": "supported",
+    "refined": 0.03532082106790912,
+    "upwind": 0.014891968658556612
+  },
+  {
+    "seed": 2028,
+    "terrain": "coastal",
+    "season": "wet",
+    "scope": "supported",
+    "refined": 0.03619001417592355,
+    "upwind": 0.013685594402180002
+  },
+  {
+    "seed": 2028,
+    "terrain": "plain",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.04850632162281,
+    "upwind": 0.017386911781649292
+  },
+  {
+    "seed": 2028,
+    "terrain": "plain",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.051232273273200735,
+    "upwind": 0.01817767961966767
+  },
+  {
+    "seed": 2028,
+    "terrain": "mountain",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.061299297815455116,
+    "upwind": 0.02331162511367765
+  },
+  {
+    "seed": 2028,
+    "terrain": "mountain",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.06170028605107058,
+    "upwind": 0.023213640918843738
+  },
+  {
+    "seed": 2028,
+    "terrain": "urban",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.05750694302205484,
+    "upwind": 0.022896337554211305
+  },
+  {
+    "seed": 2028,
+    "terrain": "urban",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.05730793350982807,
+    "upwind": 0.021607145181855605
+  },
+  {
+    "seed": 2028,
+    "terrain": "coastal",
+    "season": "holdout_Q0.85",
+    "scope": "holdout",
+    "refined": 0.03514752610032729,
+    "upwind": 0.016703963577381156
+  },
+  {
+    "seed": 2028,
+    "terrain": "coastal",
+    "season": "holdout_Q1.15",
+    "scope": "holdout",
+    "refined": 0.03565678527647037,
+    "upwind": 0.014449132873160705
+  }
+]

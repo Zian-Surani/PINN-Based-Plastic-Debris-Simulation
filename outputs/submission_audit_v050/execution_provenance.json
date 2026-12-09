@@ -1,0 +1,14 @@
+{
+  "cpu": "AMD Ryzen 9 8940HX with Radeon Graphics",
+  "torch_threads": 2,
+  "source_sha256": {
+    "core/pinn_model.py": "4c0d8d768d68b38db67fad266cc276ec0c37109b90d998db5a035ee64ef21b1e",
+    "core/pinn_inference.py": "7e7d59849770ee8e260bfc403b92bee4e0f82410bd16522c85ebaa00d1e510e6",
+    "core/sensitivity.py": "4a2b9af08715988f914671aa442e0ba68c5cb42559a160c5fd0c8419a6d90ca7",
+    "simulation/finite_volume.py": "d453abeec87c10cbe62118c8a97bbd101c77fa5c950b7abd0a291b794fc6f893",
+    "simulation/separable_reference.py": "bfae3fa8d6c355b3675169b382c5aae2332971091acd482b1ad009e38c00ff23",
+    "config.py": "20ea950ec681a82bf615587e126d38789e172bf85cef5abd1d504d6e348ee17a",
+    "outputs/submission_audit_v050/executed_audit_source.py": "34b105c59984c4086cc3fd99ed1c83058d993e8f7d3b7c3a143e464eabfdf923"
+  },
+  "note": "Executed audit preserved before adding CLI and reference-cache regeneration; numerical core unchanged. The comparison asserts baseline accuracy against the matching archived factorial case."
+}
