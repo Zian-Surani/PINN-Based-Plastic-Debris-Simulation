@@ -120,6 +120,7 @@
   "outputs/paper_figures/Fig_24_empirical_coverage.png": "30b691760115bb356dce92017ce6ca27761bc8d8f7a449639962cf11a917f60a",
   "outputs/paper_figures/Fig_25_runtime_repetitions.png": "60ddcf14c30ff2526d4f65af8efbe7b96b6bb6a05b759f459b0efed03bd7e92c",
   "outputs/paper_figures/figure_manifest.json": "a3da1108f13b042297e914b476b5e219ad565e0e2e818684c147be83b2de158f",
+  "outputs/README.md": "a8e80bef9a49764ed885203ccd43b7f9c75899b1c7a2211a51b7fac0761e0567",
   "outputs/reviewer_strengthening/ablation/pde0_2026_adam.history.json": "b635d1bdcb21e4d318072193f39278388f479b635ace244cf24228fa364b8ed5",
   "outputs/reviewer_strengthening/ablation/pde0_2026_adam.json": "486f050b916cb73544b798f097f4055821d0857cac92b0f1775f36b2f89004e4",
   "outputs/reviewer_strengthening/ablation/pde0_2026_adam.pt": "839777d38f5028cee2cd5efed42cc54217a02f6d33c6bf5fc5dbab7d9cb9be49",
