@@ -1,0 +1,386 @@
+[
+  {
+    "teacher": "upwind",
+    "case": 0,
+    "terrain": "plain",
+    "season": "dry",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.04747649577320851,
+    "upwind": 0.017056707216206418
+  },
+  {
+    "teacher": "upwind",
+    "case": 1,
+    "terrain": "plain",
+    "season": "normal",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.051378724547092386,
+    "upwind": 0.018603241716940895
+  },
+  {
+    "teacher": "upwind",
+    "case": 2,
+    "terrain": "plain",
+    "season": "wet",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.054601037214406165,
+    "upwind": 0.020020619527132508
+  },
+  {
+    "teacher": "upwind",
+    "case": 3,
+    "terrain": "mountain",
+    "season": "dry",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.05861156149427953,
+    "upwind": 0.020469642887770517
+  },
+  {
+    "teacher": "upwind",
+    "case": 4,
+    "terrain": "mountain",
+    "season": "normal",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.06047356187210256,
+    "upwind": 0.021249488922802814
+  },
+  {
+    "teacher": "upwind",
+    "case": 5,
+    "terrain": "mountain",
+    "season": "wet",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.062334160904899835,
+    "upwind": 0.02227817394289233
+  },
+  {
+    "teacher": "upwind",
+    "case": 6,
+    "terrain": "urban",
+    "season": "dry",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.05049291455062,
+    "upwind": 0.01641513730056909
+  },
+  {
+    "teacher": "upwind",
+    "case": 7,
+    "terrain": "urban",
+    "season": "normal",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.05658146910944259,
+    "upwind": 0.020485326897729927
+  },
+  {
+    "teacher": "upwind",
+    "case": 8,
+    "terrain": "urban",
+    "season": "wet",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.05710844122757835,
+    "upwind": 0.02023528433995675
+  },
+  {
+    "teacher": "upwind",
+    "case": 9,
+    "terrain": "coastal",
+    "season": "dry",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.031773121617132395,
+    "upwind": 0.013478715846111562
+  },
+  {
+    "teacher": "upwind",
+    "case": 10,
+    "terrain": "coastal",
+    "season": "normal",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.035495560865388125,
+    "upwind": 0.014379540744619867
+  },
+  {
+    "teacher": "upwind",
+    "case": 11,
+    "terrain": "coastal",
+    "season": "wet",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.03886794579427105,
+    "upwind": 0.015461078837109763
+  },
+  {
+    "teacher": "refined",
+    "case": 0,
+    "terrain": "plain",
+    "season": "dry",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.00035340629220412083,
+    "upwind": 0.03129384920244728
+  },
+  {
+    "teacher": "refined",
+    "case": 1,
+    "terrain": "plain",
+    "season": "normal",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.0003312030637384841,
+    "upwind": 0.03379751921233464
+  },
+  {
+    "teacher": "refined",
+    "case": 2,
+    "terrain": "plain",
+    "season": "wet",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.0003174770287181181,
+    "upwind": 0.03567733270748754
+  },
+  {
+    "teacher": "refined",
+    "case": 3,
+    "terrain": "mountain",
+    "season": "dry",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.00028932280712252204,
+    "upwind": 0.03957430380838767
+  },
+  {
+    "teacher": "refined",
+    "case": 4,
+    "terrain": "mountain",
+    "season": "normal",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.00026868352158030106,
+    "upwind": 0.04072686688510147
+  },
+  {
+    "teacher": "refined",
+    "case": 5,
+    "terrain": "mountain",
+    "season": "wet",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.00025336042652835365,
+    "upwind": 0.04163236434277084
+  },
+  {
+    "teacher": "refined",
+    "case": 6,
+    "terrain": "urban",
+    "season": "dry",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.0003263796344855658,
+    "upwind": 0.03512629917334434
+  },
+  {
+    "teacher": "refined",
+    "case": 7,
+    "terrain": "urban",
+    "season": "normal",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.0003079894146511938,
+    "upwind": 0.03733825223127528
+  },
+  {
+    "teacher": "refined",
+    "case": 8,
+    "terrain": "urban",
+    "season": "wet",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.00029367777145259386,
+    "upwind": 0.038133769255423354
+  },
+  {
+    "teacher": "refined",
+    "case": 9,
+    "terrain": "coastal",
+    "season": "dry",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.00042788994892429546,
+    "upwind": 0.018626762865095653
+  },
+  {
+    "teacher": "refined",
+    "case": 10,
+    "terrain": "coastal",
+    "season": "normal",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.0004248811563432532,
+    "upwind": 0.02153363462817914
+  },
+  {
+    "teacher": "refined",
+    "case": 11,
+    "terrain": "coastal",
+    "season": "wet",
+    "training_label_grid": [
+      400,
+      48
+    ],
+    "output_grid": [
+      200,
+      23
+    ],
+    "refined": 0.0004219180606814595,
+    "upwind": 0.023911026855719802
+  }
+]

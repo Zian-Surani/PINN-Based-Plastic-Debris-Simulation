@@ -1,0 +1,79 @@
+[
+  {
+    "teacher": "upwind",
+    "pde": 0,
+    "mass": 20,
+    "seed": 2029,
+    "multiplier": 0.85,
+    "retention": 0.5936176289164582,
+    "derivative": -1.7546837007598064,
+    "retention_relative_error": 0.007978727439231741,
+    "derivative_relative_error": 0.04566656473126396
+  },
+  {
+    "teacher": "upwind",
+    "pde": 0,
+    "mass": 20,
+    "seed": 2029,
+    "multiplier": 0.9,
+    "retention": 0.5066446470670876,
+    "derivative": -1.7156053342129327,
+    "retention_relative_error": 0.0010809339755645949,
+    "derivative_relative_error": 0.047579336034418045
+  },
+  {
+    "teacher": "upwind",
+    "pde": 0,
+    "mass": 20,
+    "seed": 2029,
+    "multiplier": 0.95,
+    "retention": 0.4228168506487488,
+    "derivative": -1.630784485672611,
+    "retention_relative_error": 0.009161121861053029,
+    "derivative_relative_error": 0.052257017428302605
+  },
+  {
+    "teacher": "upwind",
+    "pde": 0,
+    "mass": 20,
+    "seed": 2029,
+    "multiplier": 1.0,
+    "retention": 0.3441711406344978,
+    "derivative": -1.509557000524628,
+    "retention_relative_error": 0.02511934337157243,
+    "derivative_relative_error": 0.0583190346809696
+  },
+  {
+    "teacher": "upwind",
+    "pde": 0,
+    "mass": 20,
+    "seed": 2029,
+    "multiplier": 1.05,
+    "retention": 0.2723653430735695,
+    "derivative": -1.358038207377505,
+    "retention_relative_error": 0.05059607097391509,
+    "derivative_relative_error": 0.06396646143936865
+  },
+  {
+    "teacher": "upwind",
+    "pde": 0,
+    "mass": 20,
+    "seed": 2029,
+    "multiplier": 1.1,
+    "retention": 0.2087891092644974,
+    "derivative": -1.1812763775296988,
+    "retention_relative_error": 0.09190962800755381,
+    "derivative_relative_error": 0.06618105238516142
+  },
+  {
+    "teacher": "upwind",
+    "pde": 0,
+    "mass": 20,
+    "seed": 2029,
+    "multiplier": 1.15,
+    "retention": 0.15454472291860877,
+    "derivative": -0.9862624042960643,
+    "retention_relative_error": 0.15967727745719448,
+    "derivative_relative_error": 0.059270330647683056
+  }
+]

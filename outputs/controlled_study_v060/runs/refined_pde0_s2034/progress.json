@@ -1,0 +1,29 @@
+{
+  "adam": "outputs/controlled_study_v060/runs/refined_pde0_s2034/adam.pt",
+  "completed_refinements": [
+    {
+      "id": "refined_pde0_s2034",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2034,
+      "label_free": false,
+      "mass": 0,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde0_s2034/mass0_budget300.pt",
+      "sha256": "0320c909a8e631d48071e0bf461b7172cbd52ba17a9bb742262a42925ca42328",
+      "reused_legacy": false
+    },
+    {
+      "id": "refined_pde0_s2034",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2034,
+      "label_free": false,
+      "mass": 20,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde0_s2034/mass20_budget300.pt",
+      "sha256": "3f1e36b5e67be9e6320c9d87fd79cd959ab48f423874bd79e784f7d1ee49fe2d",
+      "reused_legacy": false
+    }
+  ]
+}

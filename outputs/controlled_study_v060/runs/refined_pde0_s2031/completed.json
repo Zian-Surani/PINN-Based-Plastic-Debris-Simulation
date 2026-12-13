@@ -1,0 +1,47 @@
+{
+  "job": {
+    "id": "refined_pde0_s2031",
+    "teacher": "refined",
+    "pde": 0,
+    "seed": 2031,
+    "label_free": false,
+    "settings": [
+      [
+        0,
+        300
+      ],
+      [
+        20,
+        300
+      ]
+    ]
+  },
+  "adam_checkpoint": "outputs/controlled_study_v060/runs/refined_pde0_s2031/adam.pt",
+  "adam_sha256": "a19fcc079e00844ddd4ae0c4bec51e638c18c169b055470d41f295604994db7d",
+  "results": [
+    {
+      "id": "refined_pde0_s2031",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2031,
+      "label_free": false,
+      "mass": 0,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde0_s2031/mass0_budget300.pt",
+      "sha256": "f35a0ffdbb700492497c300c789f92b7d0d7f52cd1a6e6c0295e6d6809e1083c",
+      "reused_legacy": false
+    },
+    {
+      "id": "refined_pde0_s2031",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2031,
+      "label_free": false,
+      "mass": 20,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde0_s2031/mass20_budget300.pt",
+      "sha256": "33308d3a431a91e0032cca2be5a7183effd5263adbd620c7f294cebe28f53956",
+      "reused_legacy": false
+    }
+  ]
+}

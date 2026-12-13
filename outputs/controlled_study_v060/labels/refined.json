@@ -1,0 +1,11 @@
+{
+  "source": "refined",
+  "grid": [
+    400,
+    48
+  ],
+  "refined_longitudinal_cells": 6400,
+  "refined_dt_max": 0.1,
+  "sampling_seed": 71713,
+  "sha256": "cff13950dd22d1f8fb6388494fa44c71bd0b3544af1bcf3f705b533048c97202"
+}

@@ -6,3 +6,10 @@ venv*/
 *.log
 *.err
 outputs/reviewer_strengthening/reference_cache/
+
+outputs/controlled_study_v060/logs/
+outputs/controlled_study_v060/status*.json
+outputs/controlled_study_v060/orchestration_recovery.json
+outputs/controlled_study_v060/reference_cache/
+outputs/controlled_study_v060/nonseparable/logs/
+outputs/controlled_study_v060/nonseparable/training_status*.json

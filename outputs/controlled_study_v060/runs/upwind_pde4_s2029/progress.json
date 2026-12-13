@@ -1,0 +1,65 @@
+{
+  "adam": "outputs/controlled_study_v060/runs/upwind_pde4_s2029/adam.pt",
+  "completed_refinements": [
+    {
+      "id": "upwind_pde4_s2029",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "label_free": false,
+      "mass": 0,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2029/mass0_budget300.pt",
+      "sha256": "bbc97fe97fd7eccaf579b08002b377351db60f4db0e2d216ac4d489587fb256f",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2029",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "label_free": false,
+      "mass": 5,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2029/mass5_budget300.pt",
+      "sha256": "3487d832c462f46d0c7dc037131b3261a02e3e2917f15dce67155673f20df3e3",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2029",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "label_free": false,
+      "mass": 20,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2029/mass20_budget300.pt",
+      "sha256": "9c0c5cfc3b037b65cf623ee3ec1c046124135f9edd19ca583f0b0b1e8bbf100e",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2029",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "label_free": false,
+      "mass": 20,
+      "budget": 150,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2029/mass20_budget150.pt",
+      "sha256": "4ded1833a654a7b7294d8c73be7bca0000d0ed09c0877698ceb68e01d7170f77",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2029",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "label_free": false,
+      "mass": 20,
+      "budget": 600,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2029/mass20_budget600.pt",
+      "sha256": "f71fcd8dd30f6e072e9ae144a9b0a0b9769bd7ba7127fd00ac8518ff87b48db1",
+      "reused_legacy": false
+    }
+  ]
+}

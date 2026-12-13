@@ -1,0 +1,11 @@
+{
+  "source": "upwind",
+  "grid": [
+    400,
+    48
+  ],
+  "refined_longitudinal_cells": null,
+  "refined_dt_max": null,
+  "sampling_seed": 71713,
+  "sha256": "4f91c9d84aba9a1cd17e47d0302fee69563b3d2371f3de06b891ffdea3588d64"
+}

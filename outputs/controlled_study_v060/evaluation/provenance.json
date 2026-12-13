@@ -1,0 +1,11 @@
+{
+  "source_sha256": {
+    "scripts/evaluate_controlled_campaign.py": "dad8fccff2722be54e971740c1f7d95ddef9d9667f815fa3d9d012b52c272fd4",
+    "core/pinn_inference.py": "7e7d59849770ee8e260bfc403b92bee4e0f82410bd16522c85ebaa00d1e510e6",
+    "core/sensitivity.py": "4a2b9af08715988f914671aa442e0ba68c5cb42559a160c5fd0c8419a6d90ca7",
+    "simulation/validation_suite.py": "ab97ea94c0b14e1489a4d0abaee5492d288ca61c3829853299f1e7e8138e6b45",
+    "simulation/separable_reference.py": "bfae3fa8d6c355b3675169b382c5aae2332971091acd482b1ad009e38c00ff23",
+    "config.py": "20ea950ec681a82bf615587e126d38789e172bf85cef5abd1d504d6e348ee17a"
+  },
+  "training_protocol_sha256": "791a56853e5b2b0973a68e47bf3d54c4b8f557402e053196df9df12c167e22ae"
+}

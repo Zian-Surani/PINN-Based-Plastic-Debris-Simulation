@@ -1,3 +1,5 @@
+> Historical baseline/development record. The ten-seed controlled study is documented in [CONTROLLED_STUDY_V060.md](CONTROLLED_STUDY_V060.md); its settings and results supersede three-seed comparative claims below. The app retains the declared baseline checkpoint.
+
 # Discretization-aware verification and discharge sensitivity
 
 This extension tests a specific scientific question: can agreement with a numerical training/reference scheme conceal PDE approximation error and change the apparent ranking of hybrid losses?

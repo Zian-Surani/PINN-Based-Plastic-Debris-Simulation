@@ -1,0 +1,31 @@
+{
+  "job": {
+    "id": "label_free_s2032",
+    "teacher": "none",
+    "pde": 4,
+    "seed": 2032,
+    "label_free": true,
+    "settings": [
+      [
+        0,
+        300
+      ]
+    ]
+  },
+  "adam_checkpoint": "outputs/controlled_study_v060/runs/label_free_s2032/adam.pt",
+  "adam_sha256": "e25a40e7c52ec1b6b713a2294eb37a3c857514d26615a51edf7a38ecf57fce7d",
+  "results": [
+    {
+      "id": "label_free_s2032",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2032,
+      "label_free": true,
+      "mass": 0,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/label_free_s2032/mass0_budget300.pt",
+      "sha256": "a3123e619047d985c60a5afbcaacdae27a78beb9f97273afb66242f2ac56d6ad",
+      "reused_legacy": false
+    }
+  ]
+}

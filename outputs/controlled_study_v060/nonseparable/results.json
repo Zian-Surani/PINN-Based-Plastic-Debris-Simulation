@@ -1,0 +1,176 @@
+{
+  "reference_checks": {
+    "teacher": 0.001193179156499596,
+    "reference": 0.0002267245078147598,
+    "time_check": 0.0002413662753986029
+  },
+  "reference_diagnostics": {
+    "minimum": -2.924228662264873e-20,
+    "relative_balance": 1.3054886098921014e-12,
+    "rank_one_relative_defect_final": 0.24491130078866333,
+    "advective_transit_fraction": 0.7808982041069384
+  },
+  "rows": [
+    {
+      "seed": 2026,
+      "pde_weight": 0,
+      "relative_spacetime_l2": 0.01576656460786234,
+      "minimum": 1.8443497597220304e-12,
+      "relative_final_mass_error": 0.003472580058962738,
+      "checkpoint_sha256": "00d0b8f60611cfbb8fef6b8e40ace49c7e8e670c0748dfc41a7b3de63f1f5e4a"
+    },
+    {
+      "seed": 2026,
+      "pde_weight": 4,
+      "relative_spacetime_l2": 0.010943399744136393,
+      "minimum": 3.880853971516274e-13,
+      "relative_final_mass_error": 0.0009284243028827902,
+      "checkpoint_sha256": "12118f40be9e8d72a28b9962f3d63b50e8ddb0f023a5ae77ee07cf20911639f0"
+    },
+    {
+      "seed": 2027,
+      "pde_weight": 0,
+      "relative_spacetime_l2": 0.020587070645668944,
+      "minimum": 3.1187451574174116e-14,
+      "relative_final_mass_error": 0.002547533038139774,
+      "checkpoint_sha256": "7bc91d2c7588dfd3f287be1a95dbaa0e7fed13f6469270495c11745a130ae36e"
+    },
+    {
+      "seed": 2027,
+      "pde_weight": 4,
+      "relative_spacetime_l2": 0.007123242907487507,
+      "minimum": 1.7384187622412894e-12,
+      "relative_final_mass_error": 0.0015593635571890363,
+      "checkpoint_sha256": "afba9cde5f1cca03e40f74c7d805330fad586482946eacf279df703f4724085e"
+    },
+    {
+      "seed": 2028,
+      "pde_weight": 0,
+      "relative_spacetime_l2": 0.02513838589839443,
+      "minimum": 5.183317493208557e-14,
+      "relative_final_mass_error": 0.0009519226038158269,
+      "checkpoint_sha256": "add2501bbb0aecd725cfa296b9e2a55645561cb600101a8b1516c8dbeece6f09"
+    },
+    {
+      "seed": 2028,
+      "pde_weight": 4,
+      "relative_spacetime_l2": 0.007469581573659239,
+      "minimum": 2.8403009653434064e-13,
+      "relative_final_mass_error": 0.003937334760884292,
+      "checkpoint_sha256": "bc1017476bfd9f41baf7b1006a57ab309ea553a3039070c60d409a76b7ff225d"
+    },
+    {
+      "seed": 2029,
+      "pde_weight": 0,
+      "relative_spacetime_l2": 0.017909396107806508,
+      "minimum": 6.609164712907678e-13,
+      "relative_final_mass_error": 0.009224840551659797,
+      "checkpoint_sha256": "f0d11f34f2f489ab19518e4d302fc30c4a438655161642003e317878d7fe06ab"
+    },
+    {
+      "seed": 2029,
+      "pde_weight": 4,
+      "relative_spacetime_l2": 0.008075845256149263,
+      "minimum": 7.784914748433513e-13,
+      "relative_final_mass_error": 0.00013733734588655414,
+      "checkpoint_sha256": "c7c49c395a8f5c8244b1b3ca50356192b8bee3606b8ccb390f8a10a85d06b9d5"
+    },
+    {
+      "seed": 2030,
+      "pde_weight": 0,
+      "relative_spacetime_l2": 0.013797330348793248,
+      "minimum": 5.391299928193816e-13,
+      "relative_final_mass_error": 0.006243484544792282,
+      "checkpoint_sha256": "a9c1dfc936940e7825c4946fe7fd3836c3d0d22d982c7c6fd921155b5009a0bd"
+    },
+    {
+      "seed": 2030,
+      "pde_weight": 4,
+      "relative_spacetime_l2": 0.008058072485394092,
+      "minimum": 1.990057207565399e-12,
+      "relative_final_mass_error": 0.000830830553039936,
+      "checkpoint_sha256": "12aec2c70dd61a26f7418a469f2dc2693141fdf723ff6f6e3ab18faca5f5d4dd"
+    },
+    {
+      "seed": 2031,
+      "pde_weight": 0,
+      "relative_spacetime_l2": 0.019694352964748026,
+      "minimum": 6.88467132695797e-13,
+      "relative_final_mass_error": 0.015120157224673794,
+      "checkpoint_sha256": "c1bbb05c61626b4c5477f1a500bfa8c4fd1cdb4f0712b8cfb524afb92ee35820"
+    },
+    {
+      "seed": 2031,
+      "pde_weight": 4,
+      "relative_spacetime_l2": 0.010482269719627494,
+      "minimum": 1.7171469324575583e-12,
+      "relative_final_mass_error": 0.0008190814025734176,
+      "checkpoint_sha256": "500cc085041f612bdf8356a7525038783f4c142e8ae29917f14612af4dc730e5"
+    },
+    {
+      "seed": 2032,
+      "pde_weight": 0,
+      "relative_spacetime_l2": 0.01322783206849452,
+      "minimum": 8.676121886902477e-13,
+      "relative_final_mass_error": 0.00600348879713809,
+      "checkpoint_sha256": "a05dab40fde65e0c9ef77fac6f385fd166af75b0d8aa529c1887ce6550cf6af1"
+    },
+    {
+      "seed": 2032,
+      "pde_weight": 4,
+      "relative_spacetime_l2": 0.006616743780992582,
+      "minimum": 6.52627474631573e-13,
+      "relative_final_mass_error": 0.0009645154392148237,
+      "checkpoint_sha256": "260c8748d4243c50ee10e8c7621ee9548b15e0ca8f924648271dcc21ded1ac72"
+    },
+    {
+      "seed": 2033,
+      "pde_weight": 0,
+      "relative_spacetime_l2": 0.023114547448267922,
+      "minimum": 2.5114038995112387e-13,
+      "relative_final_mass_error": 0.007239044620391313,
+      "checkpoint_sha256": "4231dca39356c31584ae03f36e1e51daad15aeef6d670999a1f2b4d02ff89544"
+    },
+    {
+      "seed": 2033,
+      "pde_weight": 4,
+      "relative_spacetime_l2": 0.007453925180738953,
+      "minimum": 7.57945529256121e-12,
+      "relative_final_mass_error": 0.002200734520962124,
+      "checkpoint_sha256": "dce521b36285549b15dc5d179afce52aca5186ecf3b7853632216a35815cd4b9"
+    },
+    {
+      "seed": 2034,
+      "pde_weight": 0,
+      "relative_spacetime_l2": 0.02004265854961068,
+      "minimum": 4.900575388197548e-13,
+      "relative_final_mass_error": 0.0036805680484512803,
+      "checkpoint_sha256": "35e323aae65d8584a6c5808a6ec7b4ef69d176a80028d85e3dd1e0dcdf22ed33"
+    },
+    {
+      "seed": 2034,
+      "pde_weight": 4,
+      "relative_spacetime_l2": 0.008008529143070243,
+      "minimum": 3.3575056797297e-12,
+      "relative_final_mass_error": 0.001312924727020948,
+      "checkpoint_sha256": "af68d04461adec39f071d50e0b9d265a3e74176628f5878f3831459e2ec6c201"
+    },
+    {
+      "seed": 2035,
+      "pde_weight": 0,
+      "relative_spacetime_l2": 0.025593986169590948,
+      "minimum": 2.1530657031559874e-12,
+      "relative_final_mass_error": 0.005486810430251601,
+      "checkpoint_sha256": "d18420afcd3ddb124be5a9f99a5eafdf529c20c514a62f8cdd5ff87ec1a9d833"
+    },
+    {
+      "seed": 2035,
+      "pde_weight": 4,
+      "relative_spacetime_l2": 0.008179509126860687,
+      "minimum": 1.8376210384092595e-13,
+      "relative_final_mass_error": 6.854796492935783e-05,
+      "checkpoint_sha256": "490c29ca6ad9a63776a67191ddbbf889250de777c7f820ceb37ae47d422eb1ae"
+    }
+  ],
+  "caution": "Single shear configuration; all models explicitly retrained. Field error uses centre predictions against reference cell averages."
+}

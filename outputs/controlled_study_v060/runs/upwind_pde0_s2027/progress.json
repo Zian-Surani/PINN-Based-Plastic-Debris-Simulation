@@ -1,0 +1,29 @@
+{
+  "adam": "outputs/reviewer_strengthening/ablation/pde0_2027_adam.pt",
+  "completed_refinements": [
+    {
+      "id": "upwind_pde0_s2027",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2027,
+      "label_free": false,
+      "mass": 0,
+      "budget": 300,
+      "checkpoint": "outputs/reviewer_strengthening/ablation/pde0_mass0_2027_final.pt",
+      "sha256": "f7980dc5938a2fd950be93c8c4bd354b6e01074bab6be73fa3cc52e57b4b92dd",
+      "reused_legacy": true
+    },
+    {
+      "id": "upwind_pde0_s2027",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2027,
+      "label_free": false,
+      "mass": 20,
+      "budget": 300,
+      "checkpoint": "outputs/reviewer_strengthening/ablation/pde0_mass20_2027_final.pt",
+      "sha256": "6f8454e62a964ef11220de20dca0d5169618f8a29ab8ee397c93f673437db947",
+      "reused_legacy": true
+    }
+  ]
+}

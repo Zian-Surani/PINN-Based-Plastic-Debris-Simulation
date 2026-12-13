@@ -1,0 +1,62 @@
+{
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035
+  ],
+  "pde_weights": [
+    0,
+    4
+  ],
+  "delta": 0.3,
+  "velocity": "u(y)=u0*(1+delta*cos(2*pi*y/W)); v=0",
+  "experiment": "plain/normal, 300 s, same IC and boundaries; separately retrained models",
+  "adam_iterations": 6000,
+  "adam_lr": "0.001 cosine decay to 0.00015",
+  "lbfgs_budget": 300,
+  "weights": {
+    "data": 10,
+    "initial": 20,
+    "boundary": 1,
+    "mass_snapshot": 0,
+    "integral_mass": 0
+  },
+  "teacher": [
+    3200,
+    46,
+    0.5
+  ],
+  "reference": [
+    6400,
+    92,
+    0.25
+  ],
+  "space_check": [
+    12800,
+    184,
+    0.25
+  ],
+  "time_check": [
+    6400,
+    92,
+    0.125
+  ],
+  "label_sampling_seed": 71713,
+  "label_count": 60000,
+  "output_grid": [
+    400,
+    46
+  ],
+  "interpretation": "Exploratory single-case retraining check, separate from the 12-configuration factorial. No zero-shot transfer or universal nonseparable accuracy claim.",
+  "source_sha256": {
+    "scripts/nonseparable_control.py": "dbb80c8e99cee510f783602cd1b3a92b095df95899297102365aa950020e6926",
+    "simulation/shear_reference.py": "3f6dea539b473dd6db9ca282178d68fbbfc5b81cb002c1c128c128d662440036"
+  }
+}

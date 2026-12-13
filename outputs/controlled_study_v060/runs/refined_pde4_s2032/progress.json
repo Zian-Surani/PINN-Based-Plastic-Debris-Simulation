@@ -1,0 +1,65 @@
+{
+  "adam": "outputs/controlled_study_v060/runs/refined_pde4_s2032/adam.pt",
+  "completed_refinements": [
+    {
+      "id": "refined_pde4_s2032",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "label_free": false,
+      "mass": 0,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde4_s2032/mass0_budget300.pt",
+      "sha256": "93d91c97ec7e99fd32e9af0b916e9cb6926e8deb98212135b80e538173d3587a",
+      "reused_legacy": false
+    },
+    {
+      "id": "refined_pde4_s2032",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "label_free": false,
+      "mass": 5,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde4_s2032/mass5_budget300.pt",
+      "sha256": "4d67b3846c484f424c5fe9698e3fcf9b6e681fe2e2bed0bec3642166c11dfe68",
+      "reused_legacy": false
+    },
+    {
+      "id": "refined_pde4_s2032",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "label_free": false,
+      "mass": 20,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde4_s2032/mass20_budget300.pt",
+      "sha256": "521bdaa87416d9bcee1dc93e2d42727a8ec40680441b84e3195bdf27dd882565",
+      "reused_legacy": false
+    },
+    {
+      "id": "refined_pde4_s2032",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "label_free": false,
+      "mass": 20,
+      "budget": 150,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde4_s2032/mass20_budget150.pt",
+      "sha256": "dd0c9b875554b79c660e05172279dcabbafd80dd43c6a33c1df6fb3b05d711df",
+      "reused_legacy": false
+    },
+    {
+      "id": "refined_pde4_s2032",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "label_free": false,
+      "mass": 20,
+      "budget": 600,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde4_s2032/mass20_budget600.pt",
+      "sha256": "8d73708967ee87cb44cdd98839f12d3a0f9bf1527b349876faf58e2026a6da26",
+      "reused_legacy": false
+    }
+  ]
+}

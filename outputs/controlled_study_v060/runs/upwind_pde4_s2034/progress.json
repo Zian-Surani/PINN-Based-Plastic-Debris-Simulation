@@ -1,0 +1,65 @@
+{
+  "adam": "outputs/controlled_study_v060/runs/upwind_pde4_s2034/adam.pt",
+  "completed_refinements": [
+    {
+      "id": "upwind_pde4_s2034",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "label_free": false,
+      "mass": 0,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2034/mass0_budget300.pt",
+      "sha256": "a3fa1b31599a57b007b8da4d70d17ac994b107efa95f74b2d85047099c96bf07",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2034",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "label_free": false,
+      "mass": 5,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2034/mass5_budget300.pt",
+      "sha256": "345706ef2947a034ace6257bd86ba8e1ed4ceee816020290946290f6f1536e0e",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2034",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "label_free": false,
+      "mass": 20,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2034/mass20_budget300.pt",
+      "sha256": "65e5c212be4c439daafa2dfcf32fb3cffad460891df6a627053d3c79416d3825",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2034",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "label_free": false,
+      "mass": 20,
+      "budget": 150,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2034/mass20_budget150.pt",
+      "sha256": "171d554b34b3bbbff216d3e675df154e089dace36c243f75cb3be7680813f945",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2034",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "label_free": false,
+      "mass": 20,
+      "budget": 600,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2034/mass20_budget600.pt",
+      "sha256": "fc196ee5141a3c7c27b644dc01f7008ddec7a89add34c094d8e692daa01ffe9c",
+      "reused_legacy": false
+    }
+  ]
+}

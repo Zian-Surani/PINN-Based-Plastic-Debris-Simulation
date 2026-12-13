@@ -1,0 +1,95 @@
+{
+  "job": {
+    "id": "refined_pde4_s2031",
+    "teacher": "refined",
+    "pde": 4,
+    "seed": 2031,
+    "label_free": false,
+    "settings": [
+      [
+        0,
+        300
+      ],
+      [
+        5,
+        300
+      ],
+      [
+        20,
+        300
+      ],
+      [
+        20,
+        150
+      ],
+      [
+        20,
+        600
+      ]
+    ]
+  },
+  "adam_checkpoint": "outputs/controlled_study_v060/runs/refined_pde4_s2031/adam.pt",
+  "adam_sha256": "62ee8704729e2a56ca774757c2df1c45c9a2dc798d18d7c169cf444c103a861c",
+  "results": [
+    {
+      "id": "refined_pde4_s2031",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "label_free": false,
+      "mass": 0,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde4_s2031/mass0_budget300.pt",
+      "sha256": "f82f8a38a69113a368aa071853f33aaddcfa5f1a8bd90d9d71284f46dd677b78",
+      "reused_legacy": false
+    },
+    {
+      "id": "refined_pde4_s2031",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "label_free": false,
+      "mass": 5,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde4_s2031/mass5_budget300.pt",
+      "sha256": "f0ae5a9f3c286983fd11f42b20682642f757e80966aca7255401e90d7712d9e4",
+      "reused_legacy": false
+    },
+    {
+      "id": "refined_pde4_s2031",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "label_free": false,
+      "mass": 20,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde4_s2031/mass20_budget300.pt",
+      "sha256": "590d0e837f7a60fc2badde48ed8b9d43c4e445670100aaeecf8d72853bb5d885",
+      "reused_legacy": false
+    },
+    {
+      "id": "refined_pde4_s2031",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "label_free": false,
+      "mass": 20,
+      "budget": 150,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde4_s2031/mass20_budget150.pt",
+      "sha256": "1165b7a11d12bb0e43e8b8234dc321255d460c41bb932357eda55b07e601dcfd",
+      "reused_legacy": false
+    },
+    {
+      "id": "refined_pde4_s2031",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "label_free": false,
+      "mass": 20,
+      "budget": 600,
+      "checkpoint": "outputs/controlled_study_v060/runs/refined_pde4_s2031/mass20_budget600.pt",
+      "sha256": "832de151e1df7556ec7ec7afa5f68a7b70fd838875776eda3512bc760963ebee",
+      "reused_legacy": false
+    }
+  ]
+}

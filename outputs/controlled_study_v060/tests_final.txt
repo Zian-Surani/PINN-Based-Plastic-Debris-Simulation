@@ -1,0 +1,54 @@
+test_resume_still_rejects_a_changed_refinement_budget (test_campaign_resume.CampaignResumeTests.test_resume_still_rejects_a_changed_refinement_budget) ... Prepared 50 Adam groups and 150 refinement arms
+ok
+test_saved_protocol_resumes_without_changing_settings_or_bytes (test_campaign_resume.CampaignResumeTests.test_saved_protocol_resumes_without_changing_settings_or_bytes) ... Prepared 50 Adam groups and 150 refinement arms
+Prepared 50 Adam groups and 150 refinement arms
+ok
+test_exact_integer_regrid (test_controlled_evaluation.ControlledEvaluationTests.test_exact_integer_regrid) ... ok
+test_noninteger_regrid_conserves_mass (test_controlled_evaluation.ControlledEvaluationTests.test_noninteger_regrid_conserves_mass) ... ok
+test_seed_summary (test_controlled_evaluation.ControlledEvaluationTests.test_seed_summary) ... ok
+test_basic_physics_matches_original_nonintegral_terms (test_controlled_training.ControlledTrainingTests.test_basic_physics_matches_original_nonintegral_terms) ... ok
+test_label_free_never_reads_numerical_supervision (test_controlled_training.ControlledTrainingTests.test_label_free_never_reads_numerical_supervision) ... none 71 4.0 2 2.897155523300171
+ok
+test_matched_upwind_optimizer_path_matches_legacy (test_controlled_training.ControlledTrainingTests.test_matched_upwind_optimizer_path_matches_legacy) ... Generating numerical training labels...
+hybrid seed=73 step=3/3 val=0.109052 loss=3.8361
+upwind 73 4.0 3 3.8360891342163086
+ok
+test_upwind_cache_reproduces_original_labels (test_controlled_training.ControlledTrainingTests.test_upwind_cache_reproduces_original_labels) ... ok
+test_arbitrary_positive_field_step_budget_and_positivity (test_evidence_identities.EvidenceIdentities.test_arbitrary_positive_field_step_budget_and_positivity) ... ok
+test_gate_and_flattening_identities_across_boundary_scales (test_evidence_identities.EvidenceIdentities.test_gate_and_flattening_identities_across_boundary_scales) ... ok
+test_residual_budget_identity_for_manufactured_field (test_evidence_identities.EvidenceIdentities.test_residual_budget_identity_for_manufactured_field) ... ok
+test_production_loader_rejects_shear_checkpoint (test_nonseparable_control.NonseparableControlTests.test_production_loader_rejects_shear_checkpoint) ... ok
+test_shear_residual_has_correct_velocity_and_diffusion (test_nonseparable_control.NonseparableControlTests.test_shear_residual_has_correct_velocity_and_diffusion) ... ok
+test_analytical_eigenmode_convergence_and_balance (test_reviewer_methods.ReviewerMethods.test_analytical_eigenmode_convergence_and_balance) ... ok
+test_invalid_ablation_weights_fail_before_io (test_reviewer_methods.ReviewerMethods.test_invalid_ablation_weights_fail_before_io) ... ok
+test_reference_output_and_nonnegative (test_reviewer_methods.ReviewerMethods.test_reference_output_and_nonnegative) ... ok
+test_reference_rejects_coarse_centered_advection (test_reviewer_methods.ReviewerMethods.test_reference_rejects_coarse_centered_advection) ... ok
+test_retention_derivative_matches_finite_difference (test_reviewer_methods.ReviewerMethods.test_retention_derivative_matches_finite_difference) ... ok
+test_retention_rejects_unaudited_domain (test_reviewer_methods.ReviewerMethods.test_retention_rejects_unaudited_domain) ... ok
+test_advection_diffusion_analytic_refinement (test_science.ScienceTests.test_advection_diffusion_analytic_refinement) ... ok
+test_checkpoint_guard (test_science.ScienceTests.test_checkpoint_guard) ... ok
+test_combined_bound (test_science.ScienceTests.test_combined_bound) ... ok
+test_conservative_open_flux (test_science.ScienceTests.test_conservative_open_flux) ... ok
+test_diffusion_exact_solution_refines (test_science.ScienceTests.test_diffusion_exact_solution_refines) ... ok
+test_diffusion_inlet_export_accounted (test_science.ScienceTests.test_diffusion_inlet_export_accounted) ... ok
+test_interval_undercoverage_is_explicit (test_science.ScienceTests.test_interval_undercoverage_is_explicit) ... ok
+test_invalid_experiment (test_science.ScienceTests.test_invalid_experiment) ... ok
+test_invalid_solver_inputs (test_science.ScienceTests.test_invalid_solver_inputs) ... ok
+test_mass_diagnostic_detects_unbalanced_loss (test_science.ScienceTests.test_mass_diagnostic_detects_unbalanced_loss) ... ok
+test_neural_positivity_and_hard_boundaries (test_science.ScienceTests.test_neural_positivity_and_hard_boundaries) ... ok
+test_observation_units_and_registration (test_science.ScienceTests.test_observation_units_and_registration) ... ok
+test_research_interpolation_does_not_unlock_production (test_science.ScienceTests.test_research_interpolation_does_not_unlock_production) ... ok
+test_residual_chain_rule (test_science.ScienceTests.test_residual_chain_rule) ... ok
+test_residual_intervals_reject_bad_split (test_science.ScienceTests.test_residual_intervals_reject_bad_split) ... ok
+test_scenario_grid_and_units (test_science.ScienceTests.test_scenario_grid_and_units) ... ok
+test_seeded_initialization (test_science.ScienceTests.test_seeded_initialization) ... ok
+test_single_baseline_definition (test_science.ScienceTests.test_single_baseline_definition) ... ok
+test_time_integral_not_mean (test_science.ScienceTests.test_time_integral_not_mean) ... ok
+test_rejects_underresolved_centered_advection (test_shear_reference.ShearReferenceTests.test_rejects_underresolved_centered_advection) ... ok
+test_shear_creates_nonseparable_field_and_balances (test_shear_reference.ShearReferenceTests.test_shear_creates_nonseparable_field_and_balances) ... ok
+test_zero_shear_agrees_with_separable_limit (test_shear_reference.ShearReferenceTests.test_zero_shear_agrees_with_separable_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 15.428s
+
+OK

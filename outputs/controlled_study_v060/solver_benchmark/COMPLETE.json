@@ -1,0 +1,17 @@
+{
+  "repeats": 10,
+  "warmups": 1,
+  "cpu": "AMD Ryzen 9 8940HX with Radeon Graphics",
+  "torch_threads": 2,
+  "python": "3.11.9",
+  "torch": "2.11.0+cpu",
+  "numpy": "1.26.4",
+  "timing_scope": "Complete solve or neural prediction plus common-grid output construction; excludes checkpoint loading and training. Reference construction excluded. No training processes from this campaign remain.",
+  "reference": {
+    "nx": 25600,
+    "dt_max": 0.025,
+    "relative_change_from_12800_dt_0_1": 2.4070336399736895e-05
+  },
+  "comparison_limits": "The second-order solver exploits separability; neural centre samples are compared against cell averages. No generic solver or amortized speed advantage is inferred.",
+  "source_sha256": "ee056d996645dfeaeae8254b403f0f09ffe07abee94ca999fe97c051cbf20f4f"
+}

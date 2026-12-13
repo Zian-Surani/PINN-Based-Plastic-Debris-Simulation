@@ -1,0 +1,1114 @@
+{
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035
+  ],
+  "adam_iterations": 6000,
+  "teachers": [
+    "400x48 upwind",
+    "6400-cell centered CN dt<=0.1, averaged onto 400x48"
+  ],
+  "primary_factorial": {
+    "pde_weights": [
+      0,
+      4
+    ],
+    "mass_label_weights": [
+      0,
+      20
+    ],
+    "lbfgs_budget": 300
+  },
+  "secondary_sweeps": {
+    "pde_weight": 4,
+    "mass_label_weights": [
+      0,
+      5,
+      20
+    ],
+    "mass_sweep_budget": 300,
+    "budget_sweep": [
+      150,
+      300,
+      600
+    ],
+    "budget_sweep_mass_weight": 20,
+    "teachers": [
+      "upwind",
+      "refined"
+    ]
+  },
+  "label_free": "PDE weight 4, IC 20, BC 1; no numerical labels, no physical integral penalty, no numerical mass snapshots; same positive/boundary architecture",
+  "matching": "Same initialized seed, training-point coordinates, collocation draws and nominal optimizer settings. Numerical mass labels only enter refinement. Each refinement budget restarts from the identical Adam checkpoint.",
+  "inference": "No checkpoint selection; report every completed arm and seed, including poor results. Seed is replication unit; paired t intervals and bootstrap/sign diagnostics are descriptive with multiplicity acknowledged.",
+  "timing": "Training times recorded under concurrent CPU jobs, not used for runtime superiority; solver comparison measured separately without training workers.",
+  "registration": "Locally recorded execution protocol, not public preregistration.",
+  "jobs": [
+    {
+      "id": "upwind_pde0_s2026",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2026,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde4_s2026",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2026,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde0_s2026",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2026,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde4_s2026",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2026,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "label_free_s2026",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2026,
+      "label_free": true,
+      "settings": [
+        [
+          0,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde0_s2027",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2027,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde4_s2027",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde0_s2027",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2027,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde4_s2027",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2027,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "label_free_s2027",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2027,
+      "label_free": true,
+      "settings": [
+        [
+          0,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde0_s2028",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2028,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde4_s2028",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2028,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde0_s2028",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2028,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde4_s2028",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2028,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "label_free_s2028",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2028,
+      "label_free": true,
+      "settings": [
+        [
+          0,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde0_s2029",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2029,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde4_s2029",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde0_s2029",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2029,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde4_s2029",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2029,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "label_free_s2029",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2029,
+      "label_free": true,
+      "settings": [
+        [
+          0,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde0_s2030",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2030,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde4_s2030",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2030,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde0_s2030",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2030,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde4_s2030",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2030,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "label_free_s2030",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2030,
+      "label_free": true,
+      "settings": [
+        [
+          0,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde0_s2031",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2031,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde4_s2031",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2031,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde0_s2031",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2031,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde4_s2031",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "label_free_s2031",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2031,
+      "label_free": true,
+      "settings": [
+        [
+          0,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde0_s2032",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2032,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde4_s2032",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2032,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde0_s2032",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2032,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde4_s2032",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "label_free_s2032",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2032,
+      "label_free": true,
+      "settings": [
+        [
+          0,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde0_s2033",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2033,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde4_s2033",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2033,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde0_s2033",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2033,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde4_s2033",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2033,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "label_free_s2033",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2033,
+      "label_free": true,
+      "settings": [
+        [
+          0,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde0_s2034",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2034,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde4_s2034",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde0_s2034",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2034,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde4_s2034",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2034,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "label_free_s2034",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2034,
+      "label_free": true,
+      "settings": [
+        [
+          0,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde0_s2035",
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2035,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "upwind_pde4_s2035",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde0_s2035",
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2035,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          20,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "refined_pde4_s2035",
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2035,
+      "label_free": false,
+      "settings": [
+        [
+          0,
+          300
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          20,
+          300
+        ],
+        [
+          20,
+          150
+        ],
+        [
+          20,
+          600
+        ]
+      ]
+    },
+    {
+      "id": "label_free_s2035",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2035,
+      "label_free": true,
+      "settings": [
+        [
+          0,
+          300
+        ]
+      ]
+    }
+  ],
+  "source_sha256": {
+    "core/controlled_training.py": "98074fc02f483469009fe8cdfc7afbe11cc7537e037ee6d5f42822956578552a",
+    "core/pinn_model.py": "4c0d8d768d68b38db67fad266cc276ec0c37109b90d998db5a035ee64ef21b1e",
+    "config.py": "20ea950ec681a82bf615587e126d38789e172bf85cef5abd1d504d6e348ee17a",
+    "scripts/controlled_campaign.py": "96da2a27c52b5dafa81551eb18794d4015007b601fb534e775398eca63521334",
+    "simulation/separable_reference.py": "bfae3fa8d6c355b3675169b382c5aae2332971091acd482b1ad009e38c00ff23",
+    "simulation/finite_volume.py": "d453abeec87c10cbe62118c8a97bbd101c77fa5c950b7abd0a291b794fc6f893"
+  }
+}

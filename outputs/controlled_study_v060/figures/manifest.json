@@ -1,0 +1,17 @@
+{
+  "generator": "scripts/plot_controlled_study.py",
+  "source_records": [
+    "evaluation/summary.json",
+    "evaluation/derivatives.json",
+    "solver_benchmark/accuracy_cost.json",
+    "nonseparable/results.json",
+    "nonseparable/space_check.npz"
+  ],
+  "sha256": {
+    "Fig_05_ten_seed_factorial.png": "e80db3687900a4c0731afc9002acef294cb22d25c21c529be13b41549d0ba864",
+    "Fig_08_matched_accuracy_cost.png": "33f68af0ba96ea9528745893b52e1c8606801bc92077bf1058b2639c8d092dd4",
+    "Fig_11_derivative_consistency.png": "ba0c0a096b7391a505ec5d2229f731027bfa62c4bcc025a4ac78f7611c29473e",
+    "Fig_12_weight_budget_sweeps.png": "a066d6e238097c96504c35cd0a9af353491c600060c49579e370a1e206de5435",
+    "Fig_13_nonseparable_shear.png": "9eb331d30d1f60c64102004f2a2651998ae3e1fcbbd1459d78dedf548415f37d"
+  }
+}

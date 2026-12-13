@@ -1,0 +1,95 @@
+{
+  "job": {
+    "id": "upwind_pde4_s2035",
+    "teacher": "upwind",
+    "pde": 4,
+    "seed": 2035,
+    "label_free": false,
+    "settings": [
+      [
+        0,
+        300
+      ],
+      [
+        5,
+        300
+      ],
+      [
+        20,
+        300
+      ],
+      [
+        20,
+        150
+      ],
+      [
+        20,
+        600
+      ]
+    ]
+  },
+  "adam_checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2035/adam.pt",
+  "adam_sha256": "8fe40f8d10358ef711fcc4d3e3c5c43e131df691a412b6cf27fadda7b482f67b",
+  "results": [
+    {
+      "id": "upwind_pde4_s2035",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "label_free": false,
+      "mass": 0,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2035/mass0_budget300.pt",
+      "sha256": "0237e9d5765f1995214bc093fa46b35121216411d7226f42e80275975873564f",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2035",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "label_free": false,
+      "mass": 5,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2035/mass5_budget300.pt",
+      "sha256": "d9af736cadc7a440706e20214eaccf5804f328e9c880f9fefda61c8c55e2a77d",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2035",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "label_free": false,
+      "mass": 20,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2035/mass20_budget300.pt",
+      "sha256": "a738c061879051d781ccec1c0ace74d3e0e00ca03aae9ce8a6b66091a0d66451",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2035",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "label_free": false,
+      "mass": 20,
+      "budget": 150,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2035/mass20_budget150.pt",
+      "sha256": "135da19fff185bc3aa25f2e307bfd8860fce7c431f217a778bea98caa748e1d6",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2035",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "label_free": false,
+      "mass": 20,
+      "budget": 600,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2035/mass20_budget600.pt",
+      "sha256": "e4de88dda0a211ff32e26a24ed1a3271a2895750b5a2ad3bf6ba42df69691eec",
+      "reused_legacy": false
+    }
+  ]
+}

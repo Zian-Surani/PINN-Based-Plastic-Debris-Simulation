@@ -1,0 +1,65 @@
+{
+  "adam": "outputs/checkpoints/v5/hybrid_2027.pt",
+  "completed_refinements": [
+    {
+      "id": "upwind_pde4_s2027",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "label_free": false,
+      "mass": 0,
+      "budget": 300,
+      "checkpoint": "outputs/reviewer_strengthening/ablation/pde4_mass0_2027_final.pt",
+      "sha256": "dcaaafbe1b8e9fabdb40ee68acf1644ab86c213f318764a18864e2dace213d63",
+      "reused_legacy": true
+    },
+    {
+      "id": "upwind_pde4_s2027",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "label_free": false,
+      "mass": 5,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2027/mass5_budget300.pt",
+      "sha256": "8719336624cd592dead4a53526f7fae2c09ec123268333d26933ac5f0ea7c1e9",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2027",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "label_free": false,
+      "mass": 20,
+      "budget": 300,
+      "checkpoint": "outputs/checkpoints/v5/hybrid_2027_final.pt",
+      "sha256": "5b42648daff1d022fb82fd65833c651ebd38a0898e14c486302a929753cbf3dc",
+      "reused_legacy": true
+    },
+    {
+      "id": "upwind_pde4_s2027",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "label_free": false,
+      "mass": 20,
+      "budget": 150,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2027/mass20_budget150.pt",
+      "sha256": "09abdd7d5fb293b8ca7f909ee8ff2f52fb3e2842c3ba5dcb508eaec2d02a45f9",
+      "reused_legacy": false
+    },
+    {
+      "id": "upwind_pde4_s2027",
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "label_free": false,
+      "mass": 20,
+      "budget": 600,
+      "checkpoint": "outputs/controlled_study_v060/runs/upwind_pde4_s2027/mass20_budget600.pt",
+      "sha256": "2c6e068ab96202899149fb243ba0a9d49c65381d218d3a4708069dd8cffd0a94",
+      "reused_legacy": false
+    }
+  ]
+}

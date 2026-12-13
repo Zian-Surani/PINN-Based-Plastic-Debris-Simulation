@@ -1,0 +1,5411 @@
+{
+  "groups": [
+    {
+      "teacher": "none",
+      "pde": 4,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.008145161825611754,
+        "sd": 0.00028609417274880823,
+        "descriptive_t95_interval": [
+          0.007940502383372874,
+          0.008349821267850634
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.03328534660952546,
+        "sd": 0.000494103586654261,
+        "descriptive_t95_interval": [
+          0.03293188619653872,
+          0.03363880702251219
+        ]
+      }
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.008883334269938759,
+        "sd": 0.0002527018820920323,
+        "descriptive_t95_interval": [
+          0.008702562233427972,
+          0.009064106306449545
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.03341957056406786,
+        "sd": 0.0004857527757343151,
+        "descriptive_t95_interval": [
+          0.03307208396134331,
+          0.0337670571667924
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.009096715341946648,
+        "sd": 0.0003645097448549513,
+        "descriptive_t95_interval": [
+          0.00883596077866461,
+          0.009357469905228686
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.034234334468171326,
+        "sd": 0.0005671924018264827,
+        "descriptive_t95_interval": [
+          0.033828589466500636,
+          0.03464007946984202
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.0098858745206918,
+        "sd": 0.00037926916284535027,
+        "descriptive_t95_interval": [
+          0.009614561705821962,
+          0.010157187335561637
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.03432450741616966,
+        "sd": 0.0005625584421868463,
+        "descriptive_t95_interval": [
+          0.033922077349529255,
+          0.03472693748281006
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.01060911623143994,
+        "sd": 0.0006941973862172318,
+        "descriptive_t95_interval": [
+          0.010112517337090388,
+          0.011105715125789492
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.03468667336137694,
+        "sd": 0.0006448967014941268,
+        "descriptive_t95_interval": [
+          0.03422534205231402,
+          0.03514800467043987
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.01132947642026336,
+        "sd": 0.0006796298434240178,
+        "descriptive_t95_interval": [
+          0.010843298518254215,
+          0.011815654322272506
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.03478008958803787,
+        "sd": 0.0006405255647532966,
+        "descriptive_t95_interval": [
+          0.034321885201829515,
+          0.03523829397424622
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.007089611944518809,
+        "sd": 0.00026690786497244993,
+        "descriptive_t95_interval": [
+          0.006898677560048163,
+          0.007280546328989454
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.033346679157150574,
+        "sd": 0.0003321745823646265,
+        "descriptive_t95_interval": [
+          0.03310905577566225,
+          0.0335843025386389
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.00781401010152083,
+        "sd": 0.0002840219376047387,
+        "descriptive_t95_interval": [
+          0.007610833047003091,
+          0.00801718715603857
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.03340632002283196,
+        "sd": 0.00033564952565261463,
+        "descriptive_t95_interval": [
+          0.033166210816664654,
+          0.03364642922899927
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.007352184183665292,
+        "sd": 0.00021454879622904822,
+        "descriptive_t95_interval": [
+          0.007198705220611357,
+          0.007505663146719226
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.03320985452952293,
+        "sd": 0.00038288800108151515,
+        "descriptive_t95_interval": [
+          0.0329359529537292,
+          0.03348375610531666
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.008092104214050705,
+        "sd": 0.00021205720740980223,
+        "descriptive_t95_interval": [
+          0.007940407626265501,
+          0.00824380080183591
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.033268984396529526,
+        "sd": 0.00036446636738871074,
+        "descriptive_t95_interval": [
+          0.03300826086361753,
+          0.03352970792944152
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.008588237112616106,
+        "sd": 0.0004888540108036053,
+        "descriptive_t95_interval": [
+          0.008238532019967649,
+          0.008937942205264563
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.03356245621396033,
+        "sd": 0.0004780557311456039,
+        "descriptive_t95_interval": [
+          0.03322047574523802,
+          0.03390443668268264
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.009330518492217617,
+        "sd": 0.00045220907755276393,
+        "descriptive_t95_interval": [
+          0.00900702760563963,
+          0.009654009378795604
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.0336551770962159,
+        "sd": 0.0004577157200799244,
+        "descriptive_t95_interval": [
+          0.0333277469948773,
+          0.0339826071975545
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.007704932168403536,
+        "sd": 0.00030463777264918846,
+        "descriptive_t95_interval": [
+          0.0074870074339140336,
+          0.007922856902893039
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.03342988913570006,
+        "sd": 0.0004045841801471002,
+        "descriptive_t95_interval": [
+          0.033140467048378204,
+          0.033719311223021915
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.008457168713355008,
+        "sd": 0.00026543339500582653,
+        "descriptive_t95_interval": [
+          0.00826728910115766,
+          0.008647048325552357
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.033506229585277165,
+        "sd": 0.00041720600786463585,
+        "descriptive_t95_interval": [
+          0.03320777838633137,
+          0.03380468078422296
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.006800069648804254,
+        "sd": 0.0002672430667813738,
+        "descriptive_t95_interval": [
+          0.006608895475404695,
+          0.006991243822203813
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.03303858594648547,
+        "sd": 0.0003242700438371677,
+        "descriptive_t95_interval": [
+          0.03280661713122141,
+          0.033270554761749525
+        ]
+      }
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.007537841544528278,
+        "sd": 0.00026908489249985484,
+        "descriptive_t95_interval": [
+          0.007345349808381377,
+          0.00773033328067518
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.033129390287285204,
+        "sd": 0.00030958269937186503,
+        "descriptive_t95_interval": [
+          0.03290792816531503,
+          0.03335085240925538
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.05053895268522557,
+        "sd": 0.00042781756127856273,
+        "descriptive_t95_interval": [
+          0.050232910438261856,
+          0.05084499493218928
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.020309409148285378,
+        "sd": 0.0004784847905422716,
+        "descriptive_t95_interval": [
+          0.01996712174896058,
+          0.020651696547610177
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.05061295823959183,
+        "sd": 0.00042901179063068405,
+        "descriptive_t95_interval": [
+          0.05030606169241375,
+          0.050919854786769914
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.020437146990456203,
+        "sd": 0.0004978463219400167,
+        "descriptive_t95_interval": [
+          0.020081009185935517,
+          0.02079328479497689
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.05197370358855506,
+        "sd": 0.0006230994150522598,
+        "descriptive_t95_interval": [
+          0.05152796511888013,
+          0.052419442058229994
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.02185361628949737,
+        "sd": 0.0006070533430997556,
+        "descriptive_t95_interval": [
+          0.021419356488207652,
+          0.022287876090787088
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.052055676526388,
+        "sd": 0.0006079181229463268,
+        "descriptive_t95_interval": [
+          0.05162079809886287,
+          0.052490554953913124
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.021997205546768952,
+        "sd": 0.0005994925872715006,
+        "descriptive_t95_interval": [
+          0.021568354384375467,
+          0.022426056709162437
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.02547339876398009,
+        "sd": 0.0008520565872733114,
+        "descriptive_t95_interval": [
+          0.02486387419998127,
+          0.02608292332797891
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.013131239053327876,
+        "sd": 0.0006959294327048349,
+        "descriptive_t95_interval": [
+          0.012633401127561925,
+          0.013629076979093827
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.025744241690190343,
+        "sd": 0.0008467980284797556,
+        "descriptive_t95_interval": [
+          0.02513847887254004,
+          0.026350004507840648
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.013508054295414042,
+        "sd": 0.0006885548114267042,
+        "descriptive_t95_interval": [
+          0.01301549185590845,
+          0.014000616734919634
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.026536372463785644,
+        "sd": 0.000720471396080812,
+        "descriptive_t95_interval": [
+          0.026020978275032174,
+          0.027051766652539114
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.0126115098490023,
+        "sd": 0.0005802131851862407,
+        "descriptive_t95_interval": [
+          0.012196450340033832,
+          0.01302656935797077
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.026803818467072405,
+        "sd": 0.0007131995992456094,
+        "descriptive_t95_interval": [
+          0.02629362620840394,
+          0.02731401072574087
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.01302046394225639,
+        "sd": 0.0005727089764000506,
+        "descriptive_t95_interval": [
+          0.012610772620867102,
+          0.013430155263645679
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.028940517270131434,
+        "sd": 0.0006121632474245719,
+        "descriptive_t95_interval": [
+          0.028502602063494017,
+          0.02937843247676885
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.01218510904737981,
+        "sd": 0.0004660228089202363,
+        "descriptive_t95_interval": [
+          0.011851736412670634,
+          0.012518481682088986
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.029202640384666446,
+        "sd": 0.0006273364452123568,
+        "descriptive_t95_interval": [
+          0.02875387092620561,
+          0.029651409843127283
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.012683703648651807,
+        "sd": 0.0004336876602024428,
+        "descriptive_t95_interval": [
+          0.012373462185884065,
+          0.012993945111419549
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.028806224703366867,
+        "sd": 0.0008191926112615473,
+        "descriptive_t95_interval": [
+          0.028220209611566297,
+          0.029392239795167436
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.01176777205679861,
+        "sd": 0.00044955235480359854,
+        "descriptive_t95_interval": [
+          0.011446181675186535,
+          0.012089362438410686
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.029057151257373993,
+        "sd": 0.0008169133133562736,
+        "descriptive_t95_interval": [
+          0.028472766677070768,
+          0.02964153583767722
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.012245148505527683,
+        "sd": 0.00044300488964893096,
+        "descriptive_t95_interval": [
+          0.011928241898330718,
+          0.012562055112724648
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": {
+        "n": 10,
+        "mean": 0.02855153646928573,
+        "sd": 0.000851589254332123,
+        "descriptive_t95_interval": [
+          0.027942346215133786,
+          0.029160726723437676
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.011417217596586154,
+        "sd": 0.0005001029255926184,
+        "descriptive_t95_interval": [
+          0.011059465515058502,
+          0.011774969678113806
+        ]
+      }
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": {
+        "n": 10,
+        "mean": 0.028777821102352896,
+        "sd": 0.0008485019010539467,
+        "descriptive_t95_interval": [
+          0.02817083940768972,
+          0.029384802797016073
+        ]
+      },
+      "upwind": {
+        "n": 10,
+        "mean": 0.011828348134740265,
+        "sd": 0.0004936419388580844,
+        "descriptive_t95_interval": [
+          0.01147521796469266,
+          0.01218147830478787
+        ]
+      }
+    }
+  ],
+  "seed_means": [
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2026,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.05062491149583576,
+      "upwind": 0.020532509822644363
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2026,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.0505269179980833,
+      "upwind": 0.020389879363975856
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.05185474478679574,
+      "upwind": 0.021673896475569956
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.051734751232057,
+      "upwind": 0.021490844042848845
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.027650052283854507,
+      "upwind": 0.01220433716765725
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.02737119973771337,
+      "upwind": 0.011829781625126741
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.028243217064365885,
+      "upwind": 0.012470891334136541
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.027961653015369556,
+      "upwind": 0.012069127551637486
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.02990302409116485,
+      "upwind": 0.011873259898955588
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.02962280037019744,
+      "upwind": 0.011395563079329922
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.030147132468192547,
+      "upwind": 0.012635426568785009
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.02985266729060103,
+      "upwind": 0.012134174726545169
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.030048007502178772,
+      "upwind": 0.011221517091281002
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.029775930925766247,
+      "upwind": 0.010750713772639376
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2026,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.009565919126709472,
+      "upwind": 0.034549471343516366
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2026,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008853127067490146,
+      "upwind": 0.03447015015509183
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.011457555153715826,
+      "upwind": 0.034805786238331166
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.010784040301297556,
+      "upwind": 0.03471052529870422
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.007978352852403664,
+      "upwind": 0.03373544757550082
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.0072938939461606855,
+      "upwind": 0.03373584141702546
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008335542110132118,
+      "upwind": 0.033749459803547925
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007639654609775342,
+      "upwind": 0.033741319107043116
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008764969371620862,
+      "upwind": 0.03397732627839762
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008057039005208173,
+      "upwind": 0.03392077727586878
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.009735910711120397,
+      "upwind": 0.034137004640330905
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.009010698113698888,
+      "upwind": 0.03405624696920662
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.007523964628041641,
+      "upwind": 0.03321444275142729
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.006815151850642234,
+      "upwind": 0.033186239013716444
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.009145747682929509,
+      "upwind": 0.033668389031385505
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2026,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008349819807304579,
+      "upwind": 0.03352132615853919
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2027,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.05124317809749235,
+      "upwind": 0.021223041664641135
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2027,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.05112954234228857,
+      "upwind": 0.02101412262322821
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.0525529555844176,
+      "upwind": 0.0228385926696956
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.052446075112348514,
+      "upwind": 0.02263475530176174
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.02558714388947922,
+      "upwind": 0.013651047732604
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.02532789070542794,
+      "upwind": 0.013277713859896411
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.026365705023496524,
+      "upwind": 0.01306444596145546
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.026122465803471554,
+      "upwind": 0.012666007791241272
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.028596976686083245,
+      "upwind": 0.012029475572749025
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.028371223281203693,
+      "upwind": 0.01161142351805364
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.029268271518951866,
+      "upwind": 0.012483704844179563
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.029036738598172844,
+      "upwind": 0.01204123445512522
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.028387956617152262,
+      "upwind": 0.012239246721104616
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.028153293172112764,
+      "upwind": 0.011838209448935908
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2027,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.009880337034346421,
+      "upwind": 0.03384790074227029
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2027,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.009054087200090237,
+      "upwind": 0.033652489549498774
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.011118734365254892,
+      "upwind": 0.03394311091796235
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.010345490784218547,
+      "upwind": 0.033778909015754845
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008025291095135428,
+      "upwind": 0.0334525889999901
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007305644815929371,
+      "upwind": 0.033366020549429255
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008136546475869153,
+      "upwind": 0.033161237188856545
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.0073962145528492255,
+      "upwind": 0.03308886688701975
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008495512781900381,
+      "upwind": 0.03389038308829074
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007788829865494775,
+      "upwind": 0.03379167856789943
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.009280969253445981,
+      "upwind": 0.03329309139158218
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.008582204481893707,
+      "upwind": 0.03313584783073069
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.00784842150649257,
+      "upwind": 0.03316027862751748
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.007146997357740945,
+      "upwind": 0.03307172149847243
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008438604117107026,
+      "upwind": 0.03291032037376855
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2027,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.00764617316932563,
+      "upwind": 0.032785910708589466
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2028,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.050258386124516295,
+      "upwind": 0.019827393340307208
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2028,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.050221235320599036,
+      "upwind": 0.01974130615055486
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.052067557501276646,
+      "upwind": 0.021788717677045173
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.05200612169373096,
+      "upwind": 0.021683827974085097
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.02559417269758744,
+      "upwind": 0.012820896765048
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.02539037185670074,
+      "upwind": 0.012443696246534793
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.026642588510825137,
+      "upwind": 0.012699151629497744
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.02641921435917667,
+      "upwind": 0.012252585632106735
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.028994807545769895,
+      "upwind": 0.012341394077599098
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.028774514569137336,
+      "upwind": 0.011788992693713161
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.02915430721428375,
+      "upwind": 0.01262617315877612
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.028890222439397956,
+      "upwind": 0.012000423165447294
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.02829193982471981,
+      "upwind": 0.011238243172371853
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.028147026097030202,
+      "upwind": 0.010860847133476608
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2028,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.009524927112746946,
+      "upwind": 0.03348800368822797
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2028,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008623338696304942,
+      "upwind": 0.03339203774567371
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.010740814159513085,
+      "upwind": 0.0350091962316806
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.009910494276798763,
+      "upwind": 0.034944031652668475
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.007726124437752924,
+      "upwind": 0.03339460286577993
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.0070454218621558385,
+      "upwind": 0.03333530959286695
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008151477125898145,
+      "upwind": 0.033136611302209934
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007418810309900453,
+      "upwind": 0.03304771212853328
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008435436978480397,
+      "upwind": 0.03300041936548937
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007619423274817735,
+      "upwind": 0.032930229938856706
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.009210672086681382,
+      "upwind": 0.03375590411713728
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.00839472911626037,
+      "upwind": 0.03367062953283887
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.0072373711945476265,
+      "upwind": 0.03364544050385494
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.006561919569709361,
+      "upwind": 0.033563645397972776
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008921521926336802,
+      "upwind": 0.033672080534154734
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2028,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008228525845176589,
+      "upwind": 0.033505080197590346
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2029,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.05060262860959886,
+      "upwind": 0.020431372087196014
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2029,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.05054551497897242,
+      "upwind": 0.020316859865251818
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.052473857633473064,
+      "upwind": 0.0223273943443305
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.052386189030372864,
+      "upwind": 0.022167661783367414
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.025641635556280056,
+      "upwind": 0.01276474007474175
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.025395545076543,
+      "upwind": 0.01235593047649398
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.026817186590138126,
+      "upwind": 0.012200201553046268
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.026589186496104603,
+      "upwind": 0.011770138135087085
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.02936446701168552,
+      "upwind": 0.011512747523916908
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.029162557859866146,
+      "upwind": 0.010972465005416224
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.028792339880496776,
+      "upwind": 0.011832720082142862
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.02860574565634422,
+      "upwind": 0.0113001925177692
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.028567094457672696,
+      "upwind": 0.011172991559242928
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.02841950894645674,
+      "upwind": 0.010756386990276565
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2029,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.010073617562723644,
+      "upwind": 0.03440243249049623
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2029,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.009216088538947946,
+      "upwind": 0.034347407162218194
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.011841553550372717,
+      "upwind": 0.03432120720141977
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.011155612142039901,
+      "upwind": 0.03426273345906812
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.007512553734864789,
+      "upwind": 0.03293960212605615
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.006778660055958978,
+      "upwind": 0.03290353736046268
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.007986979937411829,
+      "upwind": 0.03337054142428633
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.0072356131623364,
+      "upwind": 0.03334088730512249
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008195710730372703,
+      "upwind": 0.03370884685515786
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007453879376247123,
+      "upwind": 0.0336604443189875
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.008955093626076065,
+      "upwind": 0.03411499711919427
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.008218283136021064,
+      "upwind": 0.03405139678303497
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.007212329197042265,
+      "upwind": 0.032631697690628216
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.006442812401621319,
+      "upwind": 0.03254666972592133
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008544247063793824,
+      "upwind": 0.03304184980004433
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2029,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007756517076936011,
+      "upwind": 0.03293757027094427
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2030,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.050910436510563956,
+      "upwind": 0.020588925444829497
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2030,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.05084589179063738,
+      "upwind": 0.020471905155026227
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.052260515538458764,
+      "upwind": 0.02192522186456058
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.052209443083898965,
+      "upwind": 0.021824560748738932
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.025775043728595126,
+      "upwind": 0.013929496867289372
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.025509041924682875,
+      "upwind": 0.013600226085258803
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.026675602679713344,
+      "upwind": 0.013217573368963951
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.026410726583352005,
+      "upwind": 0.012859473266462085
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.029270568796983778,
+      "upwind": 0.012533507295974312
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.029020029654764815,
+      "upwind": 0.012101624036579724
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.029329988589315053,
+      "upwind": 0.012520312607714941
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.029044404882110447,
+      "upwind": 0.012075955941596404
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.02951297128135605,
+      "upwind": 0.012082438412739887
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.029257755710582284,
+      "upwind": 0.011747697269737917
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2030,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.009721023203698774,
+      "upwind": 0.0348079498412966
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2030,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.009074345947436158,
+      "upwind": 0.03467425359283799
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.010069638179767621,
+      "upwind": 0.034011360364287944
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.009375851208410543,
+      "upwind": 0.03390095637987811
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.007455658609610141,
+      "upwind": 0.03284793129139681
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.006787968902372411,
+      "upwind": 0.032788208986571046
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.007677192019954083,
+      "upwind": 0.033020225998723306
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007025577932955447,
+      "upwind": 0.03296298475056804
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.00823697724435874,
+      "upwind": 0.03288075358854606
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007540405325100312,
+      "upwind": 0.03281362947366185
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.008973205744570535,
+      "upwind": 0.03347157780306565
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.008281075346833236,
+      "upwind": 0.03337094156778488
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.007432592923720233,
+      "upwind": 0.032784878947453466
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.006756248938851798,
+      "upwind": 0.03272445586986719
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008792034862872607,
+      "upwind": 0.03313709653511623
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2030,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008049053836591021,
+      "upwind": 0.03299425591763907
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2031,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.05104966369235597,
+      "upwind": 0.021001746897424053
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2031,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.05099531711087435,
+      "upwind": 0.0209030590957711
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.053086512441307576,
+      "upwind": 0.0231223260551954
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.053022346815428265,
+      "upwind": 0.023012778726784346
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.02486493781188529,
+      "upwind": 0.014265111732422002
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.02453946198939299,
+      "upwind": 0.013939917548587559
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.026340552671916526,
+      "upwind": 0.014049800853684217
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.02600258736649638,
+      "upwind": 0.013674193567577875
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.028705435050125794,
+      "upwind": 0.01268974352496915
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.028396207667028807,
+      "upwind": 0.012235047132515456
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.029130141406266536,
+      "upwind": 0.013286478777022223
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.02884555230327268,
+      "upwind": 0.012843066574494987
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.027964003459841544,
+      "upwind": 0.012190813618940607
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.02771039219095217,
+      "upwind": 0.01186825187964816
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2031,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.009719196103153593,
+      "upwind": 0.033772605669562444
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2031,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008948430158405683,
+      "upwind": 0.03370440821007888
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.01179156577050938,
+      "upwind": 0.03435403164086854
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.01107671763129028,
+      "upwind": 0.03428117058970824
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.007908286384832304,
+      "upwind": 0.03370276055643435
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007214703312588146,
+      "upwind": 0.033684085055907184
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008225461161158314,
+      "upwind": 0.03391618799234007
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007540139459162213,
+      "upwind": 0.03390008720561861
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.00854095764399161,
+      "upwind": 0.03319949206320055
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007827691326466064,
+      "upwind": 0.03316722495410119
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.009653918629255616,
+      "upwind": 0.03382998497338226
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.0089329942302715,
+      "upwind": 0.03379000012224106
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.0076025902712423925,
+      "upwind": 0.03351027376127741
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.00686946755609354,
+      "upwind": 0.03346276783517072
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008977918124486442,
+      "upwind": 0.03441946262916432
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2031,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008289583699632487,
+      "upwind": 0.03433131659656801
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2032,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.05066260261924343,
+      "upwind": 0.02067875991815382
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2032,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.05053959467200469,
+      "upwind": 0.020490754822427047
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.05110393608084322,
+      "upwind": 0.02159894780997328
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.05096665944917543,
+      "upwind": 0.02135512000302834
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.025342325367321835,
+      "upwind": 0.013431374351152844
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.025105930468293635,
+      "upwind": 0.01307310290762119
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.026973986048659707,
+      "upwind": 0.012425605101920145
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.026744423833308897,
+      "upwind": 0.012020488739497837
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.02891541669209968,
+      "upwind": 0.011653286424485666
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.02869301486536801,
+      "upwind": 0.011218192350697372
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.028517851497252847,
+      "upwind": 0.01337207564432666
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.0282609076981205,
+      "upwind": 0.01296971895450299
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.028402707074483308,
+      "upwind": 0.011496180803453817
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.028225032971544398,
+      "upwind": 0.011096746337939757
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2032,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.010380307380065555,
+      "upwind": 0.034948901679164694
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2032,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.009527270488158374,
+      "upwind": 0.0348557653188513
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.012317080467867975,
+      "upwind": 0.03575803061790559
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.01156624641929,
+      "upwind": 0.035626122678156055
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.007828026206832341,
+      "upwind": 0.033145419254541834
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007137655501593558,
+      "upwind": 0.033099552208750674
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008103772209803546,
+      "upwind": 0.03268015738697184
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007418590475812788,
+      "upwind": 0.03263222084382478
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008683869326755042,
+      "upwind": 0.03325216499813947
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008023656649233605,
+      "upwind": 0.033178215518959914
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.009675579745947096,
+      "upwind": 0.03419229326683691
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.009058875301598709,
+      "upwind": 0.03413394502331031
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.007717404858704917,
+      "upwind": 0.03299740550047004
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.007042370795076159,
+      "upwind": 0.03288607479838741
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.00925624743463216,
+      "upwind": 0.03283593387807305
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2032,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.00864130240354795,
+      "upwind": 0.032692131049973004
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2033,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.04999441714002994,
+      "upwind": 0.020065566794610624
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2033,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.04988983014752363,
+      "upwind": 0.019862746134668416
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.0511350043616819,
+      "upwind": 0.021134363295225663
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.05103935406151323,
+      "upwind": 0.020956628687173913
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.024953446807536472,
+      "upwind": 0.013999030104368327
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.024641772768341567,
+      "upwind": 0.013542371083238762
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.025752724106038793,
+      "upwind": 0.013481306462081092
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.025443127899186846,
+      "upwind": 0.012998792956415761
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.02773526559750554,
+      "upwind": 0.0126515529101658
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.027460360913586446,
+      "upwind": 0.012110070133278989
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.02810617493596283,
+      "upwind": 0.012663921972697154
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.02783921371419663,
+      "upwind": 0.012075799773041872
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.0278226813488837,
+      "upwind": 0.012423199565021604
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.02750335480257253,
+      "upwind": 0.011928950366947135
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2033,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.010658010987083225,
+      "upwind": 0.03522280260440009
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2033,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.009869923346137146,
+      "upwind": 0.03514269897251116
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.011907150860154564,
+      "upwind": 0.03575928808400678
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.01121099769540759,
+      "upwind": 0.03566408678464411
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008028423687315359,
+      "upwind": 0.03370288559508278
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007172115346587005,
+      "upwind": 0.03359220534621016
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008083829195695244,
+      "upwind": 0.0334269772931348
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007182567904483956,
+      "upwind": 0.03332147836573732
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008334871907407641,
+      "upwind": 0.0340412286541194
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.0074607827788891684,
+      "upwind": 0.03393151881627868
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.009182692425412404,
+      "upwind": 0.033806424479015496
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.008307187708844293,
+      "upwind": 0.033670076340432536
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.007654225077555925,
+      "upwind": 0.033304576533654616
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.00682734087561622,
+      "upwind": 0.03319998733796476
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.009044162434841638,
+      "upwind": 0.03369479649820133
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2033,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008227651462073342,
+      "upwind": 0.03359343157470265
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2034,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.05082244605841404,
+      "upwind": 0.020417753459384715
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2034,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.05079529776767153,
+      "upwind": 0.02038041718712489
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.05198482093387178,
+      "upwind": 0.021814108799930024
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.05195191417581048,
+      "upwind": 0.021758022930675164
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.025290835509097886,
+      "upwind": 0.014121391866123581
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.02499492250006191,
+      "upwind": 0.013759400986185912
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.026508531932685014,
+      "upwind": 0.013134371181974053
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.02622907121557192,
+      "upwind": 0.012766259902662447
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.02840872276915052,
+      "upwind": 0.012656986623820742
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.028147783682139153,
+      "upwind": 0.012228757518399387
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.029575570154928277,
+      "upwind": 0.012538584708676156
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.029338044034795882,
+      "upwind": 0.012062225555014804
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.028545607791755263,
+      "upwind": 0.012282930981364652
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.028286239562546257,
+      "upwind": 0.01186952589773691
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2034,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.009801605801827316,
+      "upwind": 0.033978027992736325
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2034,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008982186697283033,
+      "upwind": 0.03393616332805947
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.011335752058367616,
+      "upwind": 0.0348903408947749
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.010706868084570574,
+      "upwind": 0.034846583012312624
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.00740795061819331,
+      "upwind": 0.033376565180155825
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.006668823511398535,
+      "upwind": 0.03330557996218202
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.007847336891772567,
+      "upwind": 0.03322576763164244
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007071847981514407,
+      "upwind": 0.033157521216759425
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008025327609888415,
+      "upwind": 0.03338388045278074
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007179567423943102,
+      "upwind": 0.03332268867560975
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.008561977949253848,
+      "upwind": 0.03299011019489553
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.0077478255821416195,
+      "upwind": 0.03290584349052851
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.007190711347886528,
+      "upwind": 0.03307554930066294
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.00640194798047025,
+      "upwind": 0.03297814570484587
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008919598693976764,
+      "upwind": 0.03363114970251306
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2034,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.00817814329415941,
+      "upwind": 0.03346327231210877
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2035,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.04996091204786782,
+      "upwind": 0.019604400475370595
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2035,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.04990038472360083,
+      "upwind": 0.01952304108482533
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.0520368604017536,
+      "upwind": 0.02174848647616338
+    },
+    {
+      "teacher": "upwind",
+      "pde": 0,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.05197418123121489,
+      "upwind": 0.021651962696509895
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.026742823250265623,
+      "upwind": 0.013893116292733302
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.02645785061264281,
+      "upwind": 0.0134902497143346
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.02771809004288496,
+      "upwind": 0.013461291975804432
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.027441268065818036,
+      "upwind": 0.013038030947334436
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.03067682833317108,
+      "upwind": 0.012509531202640548
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.03041375417037681,
+      "upwind": 0.012015585100002234
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.030004626181013936,
+      "upwind": 0.012877638122197372
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.029691676084302142,
+      "upwind": 0.01234829881026015
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.03023524166548558,
+      "upwind": 0.011935919421881673
+    },
+    {
+      "teacher": "upwind",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.030036830313293746,
+      "upwind": 0.011454846868523213
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2035,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.009533800894563056,
+      "upwind": 0.03422697811002564
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2035,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008818355279212816,
+      "upwind": 0.03416797064689195
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.01071491963710991,
+      "upwind": 0.03494854368914105
+    },
+    {
+      "teacher": "refined",
+      "pde": 0,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.009958843771075629,
+      "upwind": 0.03485161474287461
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008269433388268037,
+      "upwind": 0.03376539678338104
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007491232190443562,
+      "upwind": 0.03365645109210035
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 5,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.00837290501281204,
+      "upwind": 0.03300267794358209
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 5,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.007592825447862695,
+      "upwind": 0.032905467485002476
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008858053538774288,
+      "upwind": 0.033727800508649805
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008098046658635316,
+      "upwind": 0.033582483816776816
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 150,
+      "scope": "supported",
+      "refined": 0.01007516475041285,
+      "upwind": 0.032960382976718494
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 150,
+      "scope": "holdout",
+      "refined": 0.009348498108597655,
+      "upwind": 0.03283963447949491
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 600,
+      "scope": "supported",
+      "refined": 0.007958804440048688,
+      "upwind": 0.032969359255905654
+    },
+    {
+      "teacher": "refined",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 20,
+      "budget": 600,
+      "scope": "holdout",
+      "refined": 0.007136439162220704,
+      "upwind": 0.03276615228253571
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 0,
+      "budget": 300,
+      "scope": "supported",
+      "refined": 0.008793260358410817,
+      "upwind": 0.03318462665825746
+    },
+    {
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2035,
+      "mass": 0,
+      "budget": 300,
+      "scope": "holdout",
+      "refined": 0.008084847661370536,
+      "upwind": 0.03302917130859981
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "teacher": "upwind",
+      "scope": "supported",
+      "contrast": "PDE effect at mass=0",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.022974859211981256,
+        -0.02565603420801313,
+        -0.024664213426928854,
+        -0.024960993053318805,
+        -0.02513539278196883,
+        -0.026184725880470685,
+        -0.025320277251921593,
+        -0.025040970332493466,
+        -0.02553161054931615,
+        -0.023218088797602194
+      ],
+      "n": 10,
+      "mean": -0.0248687165494015,
+      "sd": 0.0010251003651024582,
+      "descriptive_t95_interval": [
+        -0.02560202917490871,
+        -0.024135403923894287
+      ],
+      "paired_bootstrap95_interval": [
+        -0.02543419378796105,
+        -0.02422205767338595
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "supported",
+      "contrast": "PDE effect at mass=0",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.008328172654987113,
+        -0.007571993932037136,
+        -0.0070064965752592075,
+        -0.007666632012454265,
+        -0.006659428577540125,
+        -0.0067366351650020515,
+        -0.007247385567000974,
+        -0.0060665366902422965,
+        -0.006296361593261133,
+        -0.005711284182637293
+      ],
+      "n": 10,
+      "mean": -0.006929092695042159,
+      "sd": 0.0007999430820856902,
+      "descriptive_t95_interval": [
+        -0.0075013375032097545,
+        -0.006356847886874563
+      ],
+      "paired_bootstrap95_interval": [
+        -0.00739817501158129,
+        -0.0064699812082857884
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "supported",
+      "contrast": "PDE effect at mass=20",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.02195172069563089,
+        -0.023955978898334358,
+        -0.02307274995550675,
+        -0.023109390621787546,
+        -0.022989946741474986,
+        -0.024381077391181782,
+        -0.022188519388743538,
+        -0.023399738764176357,
+        -0.02357609816472126,
+        -0.02136003206858252
+      ],
+      "n": 10,
+      "mean": -0.022998525269013997,
+      "sd": 0.0009295861607200053,
+      "descriptive_t95_interval": [
+        -0.02366351114879624,
+        -0.022333539389231754
+      ],
+      "paired_bootstrap95_interval": [
+        -0.02353932077894354,
+        -0.022434592471771854
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "supported",
+      "contrast": "PDE effect at mass=20",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.009800636576614369,
+        -0.010809117096946574,
+        -0.009447323599446075,
+        -0.01081464682041359,
+        -0.009391714568586269,
+        -0.01043258253022625,
+        -0.009945661385487614,
+        -0.008482810385059863,
+        -0.009157122176109282,
+        -0.009238955273522833
+      ],
+      "n": 10,
+      "mean": -0.009752057041241272,
+      "sd": 0.000760142363483176,
+      "descriptive_t95_interval": [
+        -0.010295830130493261,
+        -0.009208283951989284
+      ],
+      "paired_bootstrap95_interval": [
+        -0.010200108921637183,
+        -0.009310717749432557
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "supported",
+      "contrast": "Mass-label effect at PDE=0",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.001229833290959978,
+        0.0013097774869252551,
+        0.0018091713767603504,
+        0.0018712290238742033,
+        0.0013500790278948085,
+        0.002036848748951603,
+        0.00044133346159978826,
+        0.0011405872216519591,
+        0.0011623748754577418,
+        0.002075948353885783
+      ],
+      "n": 10,
+      "mean": 0.0014427182867961471,
+      "sd": 0.0005072916244150254,
+      "descriptive_t95_interval": [
+        0.0010798237199208154,
+        0.0018056128536714788
+      ],
+      "paired_bootstrap95_interval": [
+        0.001137843021903845,
+        0.0017331505367009874
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "supported",
+      "contrast": "Mass-label effect at PDE=0",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.0011413866529255932,
+        0.0016155510050544636,
+        0.0019613243367379643,
+        0.0018960222571344845,
+        0.001336296419731084,
+        0.0021205791577713455,
+        0.0009201878918194614,
+        0.0010687965006150393,
+        0.0013963553405453091,
+        0.002144086000792786
+      ],
+      "n": 10,
+      "mean": 0.001560058556312753,
+      "sd": 0.0004515607404936144,
+      "descriptive_t95_interval": [
+        0.0012370314621274374,
+        0.0018830856504980687
+      ],
+      "paired_bootstrap95_interval": [
+        0.0012996082102594696,
+        0.0018271421470291897
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "supported",
+      "contrast": "Mass-label effect at PDE=4",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.002252971807310343,
+        0.0030098327966040263,
+        0.0034006348481824544,
+        0.0037228314554054627,
+        0.0034955250683886517,
+        0.0038404972382405055,
+        0.003573091324777844,
+        0.0027818187899690677,
+        0.003117887260052632,
+        0.003934005082905458
+      ],
+      "n": 10,
+      "mean": 0.0033129095671836444,
+      "sd": 0.0005245418885430792,
+      "descriptive_t95_interval": [
+        0.0029376749047341864,
+        0.0036881442296331024
+      ],
+      "paired_bootstrap95_interval": [
+        0.002986998733532513,
+        0.0036039896494597353
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "supported",
+      "contrast": "Mass-label effect at PDE=4",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.0003310772687016624,
+        -0.0016215721598549747,
+        -0.00047950268744890306,
+        -0.001251992550824841,
+        -0.0013959895713150598,
+        -0.0015753682074528524,
+        -0.0017780879266671781,
+        -0.001347477194202527,
+        -0.0014644052423028395,
+        -0.0013835850900927541
+      ],
+      "n": 10,
+      "mean": -0.0012629057898863592,
+      "sd": 0.0004777098156964392,
+      "descriptive_t95_interval": [
+        -0.0016046388056032241,
+        -0.0009211727741694943
+      ],
+      "paired_bootstrap95_interval": [
+        -0.0015156452929487895,
+        -0.000959564471984775
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "holdout",
+      "contrast": "PDE effect at mass=0",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.023155718260369933,
+        -0.025801651636860632,
+        -0.024830863463898296,
+        -0.025149969902429417,
+        -0.025336849865954504,
+        -0.02645585512148136,
+        -0.025433664203711053,
+        -0.02524805737918206,
+        -0.025800375267609615,
+        -0.02344253411095802
+      ],
+      "n": 10,
+      "mean": -0.025065553921245494,
+      "sd": 0.0010328506986868582,
+      "descriptive_t95_interval": [
+        -0.02580441080140602,
+        -0.024326697041084967
+      ],
+      "paired_bootstrap95_interval": [
+        -0.02564103633964494,
+        -0.02442047270328163
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "holdout",
+      "contrast": "PDE effect at mass=0",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.008560097738849115,
+        -0.007736408763331797,
+        -0.007297609904020067,
+        -0.007960929388757837,
+        -0.006871679069767423,
+        -0.006963141547183542,
+        -0.007417651914805857,
+        -0.0063203750514296535,
+        -0.006621016200938978,
+        -0.006032791370490729
+      ],
+      "n": 10,
+      "mean": -0.0071781700949574995,
+      "sd": 0.0007748822986994459,
+      "descriptive_t95_interval": [
+        -0.007732487498660268,
+        -0.006623852691254731
+      ],
+      "paired_bootstrap95_interval": [
+        -0.00763812143881306,
+        -0.006735329873763274
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "holdout",
+      "contrast": "PDE effect at mass=20",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.02211195086185956,
+        -0.02407485183114482,
+        -0.02323160712459362,
+        -0.023223631170506718,
+        -0.02318941342913415,
+        -0.024626139148399458,
+        -0.02227364458380742,
+        -0.02357899314792678,
+        -0.023804130493671326,
+        -0.021560427060838078
+      ],
+      "n": 10,
+      "mean": -0.023167478885188195,
+      "sd": 0.0009445237513927202,
+      "descriptive_t95_interval": [
+        -0.023843150473616993,
+        -0.022491807296759397
+      ],
+      "paired_bootstrap95_interval": [
+        -0.02371774297555765,
+        -0.022599059630769545
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "holdout",
+      "contrast": "PDE effect at mass=20",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.010095280963518923,
+        -0.0110233317837081,
+        -0.009894835280371935,
+        -0.01119519677795119,
+        -0.009722936712159208,
+        -0.01077773159426889,
+        -0.010136927652330967,
+        -0.008846558553894924,
+        -0.009529265412275776,
+        -0.00963637759650766
+      ],
+      "n": 10,
+      "mean": -0.010085844232698758,
+      "sd": 0.0007308114355609361,
+      "descriptive_t95_interval": [
+        -0.010608635240102526,
+        -0.00956305322529499
+      ],
+      "paired_bootstrap95_interval": [
+        -0.010518943519129912,
+        -0.00966003621313956
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "holdout",
+      "contrast": "Mass-label effect at PDE=0",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.0012078332339737,
+        0.0013165327700599416,
+        0.0017848863731319206,
+        0.0018406740514004469,
+        0.0013635512932615862,
+        0.002027029704553915,
+        0.00042706477717074226,
+        0.0011495239139895988,
+        0.0011566164081389524,
+        0.0020737965076140577
+      ],
+      "n": 10,
+      "mean": 0.0014347509033294861,
+      "sd": 0.0005045595454318895,
+      "descriptive_t95_interval": [
+        0.0010738107480224464,
+        0.0017956910586365258
+      ],
+      "paired_bootstrap95_interval": [
+        0.0011310635941497807,
+        0.0017218555704876242
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "holdout",
+      "contrast": "Mass-label effect at PDE=0",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.0011009646788729885,
+        0.0016206326785335318,
+        0.0019425218235302362,
+        0.0018508019181155966,
+        0.0013526555937127052,
+        0.0021097196310132446,
+        0.0008643651806012932,
+        0.001093882552505497,
+        0.001377605743550274,
+        0.0021289216116845665
+      ],
+      "n": 10,
+      "mean": 0.0015442071412119934,
+      "sd": 0.0004529018071532603,
+      "descriptive_t95_interval": [
+        0.0012202207057303092,
+        0.0018681935766936776
+      ],
+      "paired_bootstrap95_interval": [
+        0.0012834013188498506,
+        0.0018108675434349878
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "holdout",
+      "contrast": "Mass-label effect at PDE=4",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.0022516006324840715,
+        0.0030433325757757528,
+        0.0033841427124365955,
+        0.003767012783323146,
+        0.0035109877300819395,
+        0.003856745677635817,
+        0.003587084397074374,
+        0.002818588145244879,
+        0.003152861182077242,
+        0.0039559035577340015
+      ],
+      "n": 10,
+      "mean": 0.003332825939386782,
+      "sd": 0.0005270400173383765,
+      "descriptive_t95_interval": [
+        0.00295580422325156,
+        0.0037098476555220044
+      ],
+      "paired_bootstrap95_interval": [
+        0.003004682044746493,
+        0.00362435449190537
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "upwind",
+      "scope": "holdout",
+      "contrast": "Mass-label effect at PDE=4",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.0004342185457968193,
+        -0.0016662903418427702,
+        -0.0006547035528216318,
+        -0.001383465471077757,
+        -0.0014986020486790798,
+        -0.0017048704160721028,
+        -0.0018549105569238174,
+        -0.0014323009499597732,
+        -0.0015306434677865247,
+        -0.001474664614332365
+      ],
+      "n": 10,
+      "mean": -0.001363466996529264,
+      "sd": 0.00045696289247796094,
+      "descriptive_t95_interval": [
+        -0.0016903585574437807,
+        -0.0010365754356147475
+      ],
+      "paired_bootstrap95_interval": [
+        -0.0016046860427236364,
+        -0.0010736950074644812
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "supported",
+      "contrast": "PDE effect at mass=0",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.0015875662743058076,
+        -0.0018550459392109933,
+        -0.001798802674994022,
+        -0.002561063827858855,
+        -0.002265364594088633,
+        -0.001810909718321289,
+        -0.0025522811732332142,
+        -0.002629587299767866,
+        -0.002393655183634006,
+        -0.0012643675062950187
+      ],
+      "n": 10,
+      "mean": -0.0020718644191709706,
+      "sd": 0.00047121934348585216,
+      "descriptive_t95_interval": [
+        -0.0024089544307688664,
+        -0.0017347744075730746
+      ],
+      "paired_bootstrap95_interval": [
+        -0.00233572320467406,
+        -0.001785009254327578
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "supported",
+      "contrast": "PDE effect at mass=0",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.000814023768015544,
+        -0.0003953117422801841,
+        -9.340082244804065e-05,
+        -0.0014628303644400806,
+        -0.0019600185498997863,
+        -6.98451131280961e-05,
+        -0.0018034824246228598,
+        -0.0015199170093173134,
+        -0.0006014628125804999,
+        -0.00046158132664460283
+      ],
+      "n": 10,
+      "mean": -0.0009181873933377007,
+      "sd": 0.0007087456860411045,
+      "descriptive_t95_interval": [
+        -0.0014251935144366486,
+        -0.00041118127223875285
+      ],
+      "paired_bootstrap95_interval": [
+        -0.0013357869150741305,
+        -0.0005093642051560828
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "supported",
+      "contrast": "PDE effect at mass=20",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.0026925857820949643,
+        -0.0026232215833545108,
+        -0.002305377181032688,
+        -0.003645842820000014,
+        -0.0018326609354088821,
+        -0.0032506081265177705,
+        -0.003633211141112933,
+        -0.003572278952746923,
+        -0.003310424448479201,
+        -0.0018568660983356213
+      ],
+      "n": 10,
+      "mean": -0.002872307706908351,
+      "sd": 0.0007094668575281322,
+      "descriptive_t95_interval": [
+        -0.0033798297230109462,
+        -0.002364785690805756
+      ],
+      "paired_bootstrap95_interval": [
+        -0.003279017270960315,
+        -0.002450396924378492
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "supported",
+      "contrast": "PDE effect at mass=20",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.000828459959933546,
+        -5.2727829671611604e-05,
+        -0.0020087768661912267,
+        -0.0006123603462619073,
+        -0.0011306067757418867,
+        -0.001154539577667986,
+        -0.0025058656197661233,
+        -0.0017180594298873836,
+        -0.0015064604419941577,
+        -0.0012207431804912433
+      ],
+      "n": 10,
+      "mean": -0.0012738600027607072,
+      "sd": 0.0007050660928384337,
+      "descriptive_t95_interval": [
+        -0.0017782339014508967,
+        -0.0007694861040705175
+      ],
+      "paired_bootstrap95_interval": [
+        -0.0016891307656908433,
+        -0.0008591187374990618
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "supported",
+      "contrast": "Mass-label effect at PDE=0",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.0018916360270063541,
+        0.0012383973309084712,
+        0.0012158870467661384,
+        0.0017679359876490736,
+        0.00034861497606884784,
+        0.002072369667355788,
+        0.0019367730878024191,
+        0.001249139873071339,
+        0.0015341462565402995,
+        0.001181118742546854
+      ],
+      "n": 10,
+      "mean": 0.0014436018995715584,
+      "sd": 0.0005112473207343186,
+      "descriptive_t95_interval": [
+        0.0010778775980162278,
+        0.001809326201126889
+      ],
+      "paired_bootstrap95_interval": [
+        0.001123565535984715,
+        0.001726542407482611
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "supported",
+      "contrast": "Mass-label effect at PDE=0",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.0002563148948147992,
+        9.521017569206341e-05,
+        0.0015211925434526277,
+        -8.122528907646143e-05,
+        -0.0007965894770086551,
+        0.0005814259713060946,
+        0.0008091289387408968,
+        0.0005364854796066909,
+        0.0009123129020385742,
+        0.0007215655791154088
+      ],
+      "n": 10,
+      "mean": 0.0004555821718682039,
+      "sd": 0.0006313939105024618,
+      "descriptive_t95_interval": [
+        3.910177591283999e-06,
+        0.0009072541661451238
+      ],
+      "paired_bootstrap95_interval": [
+        7.340299480189421e-05,
+        0.0008149631528686535
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.109375
+    },
+    {
+      "teacher": "refined",
+      "scope": "supported",
+      "contrast": "Mass-label effect at PDE=4",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.0007866165192171974,
+        0.00047022168676495377,
+        0.0007093125407274725,
+        0.0006831569955079147,
+        0.0007813186347485988,
+        0.0006326712591593064,
+        0.0008558431199227005,
+        0.00030644822009228204,
+        0.0006173769916951047,
+        0.0005886201505062513
+      ],
+      "n": 10,
+      "mean": 0.0006431586118341782,
+      "sd": 0.00016258654595641445,
+      "descriptive_t95_interval": [
+        0.0005268512033634665,
+        0.0007594660203048898
+      ],
+      "paired_bootstrap95_interval": [
+        0.0005432256310328185,
+        0.0007322559166416643
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "supported",
+      "contrast": "Mass-label effect at PDE=4",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.00024187870289679725,
+        0.00043779408830063593,
+        -0.0003941835002905583,
+        0.0007692447291017118,
+        3.2822297149244506e-05,
+        -0.0005032684932337952,
+        0.00010674574359763322,
+        0.0003383430590366207,
+        7.315272624916491e-06,
+        -3.759627473123167e-05
+      ],
+      "n": 10,
+      "mean": 9.990956244519747e-05,
+      "sd": 0.0003770001475201417,
+      "descriptive_t95_interval": [
+        -0.00016978009664195888,
+        0.00036959922153235385
+      ],
+      "paired_bootstrap95_interval": [
+        -0.00012207872421060549,
+        0.00032357432929133815
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.34375
+    },
+    {
+      "teacher": "refined",
+      "scope": "holdout",
+      "contrast": "PDE effect at mass=0",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.0015592331213294605,
+        -0.0017484423841608657,
+        -0.0015779168341491035,
+        -0.0024374284829889684,
+        -0.002286377045063747,
+        -0.0017337268458175372,
+        -0.002389614986564816,
+        -0.0026978079995501406,
+        -0.0023133631858844985,
+        -0.0013271230887692536
+      ],
+      "n": 10,
+      "mean": -0.002007103397427839,
+      "sd": 0.0004677557339750822,
+      "descriptive_t95_interval": [
+        -0.002341715692042559,
+        -0.001672491102813119
+      ],
+      "paired_bootstrap95_interval": [
+        -0.002273616645077356,
+        -0.0017281679892885728
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "holdout",
+      "contrast": "PDE effect at mass=0",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.0007343087380663749,
+        -0.0002864690000695183,
+        -5.672815280675925e-05,
+        -0.0014438698017555165,
+        -0.0018860446062669428,
+        -2.0323154171698887e-05,
+        -0.0017562131101006295,
+        -0.0015504936263010041,
+        -0.0006305833658774435,
+        -0.0005115195547915966
+      ],
+      "n": 10,
+      "mean": -0.0008876553110207484,
+      "sd": 0.0007098601023112014,
+      "descriptive_t95_interval": [
+        -0.001395458637494656,
+        -0.0003798519845468409
+      ],
+      "paired_bootstrap95_interval": [
+        -0.0013057889857517034,
+        -0.00047836434216244655
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "holdout",
+      "contrast": "PDE effect at mass=20",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.0027270012960893836,
+        -0.002556660918723771,
+        -0.0022910710019810286,
+        -0.0037017327657927783,
+        -0.0018354458833102312,
+        -0.0032490263048242166,
+        -0.003542589770056396,
+        -0.003750214916518421,
+        -0.0035273006606274717,
+        -0.0018607971124403131
+      ],
+      "n": 10,
+      "mean": -0.002904184063036401,
+      "sd": 0.0007472568925248868,
+      "descriptive_t95_interval": [
+        -0.0034387394416514655,
+        -0.0023696286844213364
+      ],
+      "paired_bootstrap95_interval": [
+        -0.003332271771523341,
+        -0.002457852634596371
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "holdout",
+      "contrast": "PDE effect at mass=20",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        -0.0007897480228354417,
+        1.2769552144582808e-05,
+        -0.002013801713811769,
+        -0.0006022891400806196,
+        -0.0010873269062162613,
+        -0.0011139456356070512,
+        -0.0024479071591961415,
+        -0.0017325679683654338,
+        -0.0015238943367028718,
+        -0.001269130926097796
+      ],
+      "n": 10,
+      "mean": -0.0012567842256768803,
+      "sd": 0.0007146943258698307,
+      "descriptive_t95_interval": [
+        -0.0017680457473585448,
+        -0.0007455227039952158
+      ],
+      "paired_bootstrap95_interval": [
+        -0.0016739927043386274,
+        -0.0008320025116559938
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.021484375
+    },
+    {
+      "teacher": "refined",
+      "scope": "holdout",
+      "contrast": "Mass-label effect at PDE=0",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.0019309132338074103,
+        0.00129140358412831,
+        0.0012871555804938213,
+        0.0019395236030919551,
+        0.000301505260974385,
+        0.0021282874728845973,
+        0.002038975931131627,
+        0.0013410743492704436,
+        0.001724681387287541,
+        0.001140488491862813
+      ],
+      "n": 10,
+      "mean": 0.0015124008894932903,
+      "sd": 0.0005570519683420549,
+      "descriptive_t95_interval": [
+        0.0011139099169454032,
+        0.0019108918620411774
+      ],
+      "paired_bootstrap95_interval": [
+        0.001161389431241877,
+        0.0018153478086039244
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "holdout",
+      "contrast": "Mass-label effect at PDE=0",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.00024037514361238688,
+        0.0001264194662560711,
+        0.0015519939069947655,
+        -8.467370315007328e-05,
+        -0.0007732972129598781,
+        0.0005767623796293572,
+        0.0007703573593047519,
+        0.0005213878121329493,
+        0.0009104196842531567,
+        0.0006836440959826634
+      ],
+      "n": 10,
+      "mean": 0.0004523388932056151,
+      "sd": 0.0006267805265938114,
+      "descriptive_t95_interval": [
+        3.9671149677237205e-06,
+        0.0009007106714435065
+      ],
+      "paired_bootstrap95_interval": [
+        7.596943415560135e-05,
+        0.0008109380543694569
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.109375
+    },
+    {
+      "teacher": "refined",
+      "scope": "holdout",
+      "contrast": "Mass-label effect at PDE=4",
+      "metric": "refined",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.0007631450590474872,
+        0.0004831850495654044,
+        0.0005740014126618962,
+        0.0006752193202881453,
+        0.0007524364227279009,
+        0.000612988013877918,
+        0.0008860011476400469,
+        0.0002886674323021631,
+        0.0005107439125445678,
+        0.0006068144681917534
+      ],
+      "n": 10,
+      "mean": 0.0006153202238847283,
+      "sd": 0.00016812432066445592,
+      "descriptive_t95_interval": [
+        0.0004950513300328116,
+        0.000735589117736645
+      ],
+      "paired_bootstrap95_interval": [
+        0.0005146184010783765,
+        0.0007106942383487673
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.001953125
+    },
+    {
+      "teacher": "refined",
+      "scope": "holdout",
+      "contrast": "Mass-label effect at PDE=4",
+      "metric": "upwind",
+      "direction": "right minus left; negative favors added term",
+      "seed_deltas": [
+        0.00018493585884332003,
+        0.0004256580184701722,
+        -0.00040507965401024443,
+        0.0007569069585248236,
+        2.5420487090803412e-05,
+        -0.0005168601018059951,
+        7.866331020923989e-05,
+        0.00033931347006851964,
+        1.7108713427728406e-05,
+        -7.396727532353597e-05
+      ],
+      "n": 10,
+      "mean": 8.320997854948317e-05,
+      "sd": 0.00037683192016072425,
+      "descriptive_t95_interval": [
+        -0.0001863593379343377,
+        0.000352779295033304
+      ],
+      "paired_bootstrap95_interval": [
+        -0.00013787211715927944,
+        0.0003084683900499481
+      ],
+      "bootstrap_seed": 60101,
+      "bootstrap_replicates": 20000,
+      "two_sided_sign_p": 0.34375
+    }
+  ],
+  "teacher_contrasts": [
+    {
+      "scope": "supported",
+      "pde": 0,
+      "mass": 0,
+      "metric": "refined",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        -0.04105899236912629,
+        -0.04136284106314593,
+        -0.04073345901176935,
+        -0.040529011046875216,
+        -0.04118941330686518,
+        -0.04133046758920238,
+        -0.040282295239177875,
+        -0.039336406152946715,
+        -0.04102084025658672,
+        -0.04042711115330476
+      ],
+      "n": 10,
+      "mean": -0.04072708371890004,
+      "sd": 0.0006182000980581326,
+      "descriptive_t95_interval": [
+        -0.04116931742832859,
+        -0.04028485000947149
+      ],
+      "paired_bootstrap95_interval": [
+        -0.04106029733320776,
+        -0.040337508547978185
+      ]
+    },
+    {
+      "scope": "supported",
+      "pde": 0,
+      "mass": 0,
+      "metric": "upwind",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        0.014016961520872003,
+        0.012624859077629152,
+        0.013660610347920762,
+        0.013971060403300217,
+        0.014219024396467102,
+        0.012770858772138391,
+        0.014270141761010876,
+        0.015157235809789466,
+        0.01356027453335161,
+        0.014622577634655045
+      ],
+      "n": 10,
+      "mean": 0.013887360425713462,
+      "sd": 0.0007769126134743715,
+      "descriptive_t95_interval": [
+        0.01333159062231512,
+        0.014443130229111804
+      ],
+      "paired_bootstrap95_interval": [
+        0.013422098993995237,
+        0.014338410300746642
+      ]
+    },
+    {
+      "scope": "supported",
+      "pde": 0,
+      "mass": 20,
+      "metric": "refined",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        -0.040397189633079915,
+        -0.04143422121916271,
+        -0.04132674334176356,
+        -0.04063230408310035,
+        -0.04219087735869114,
+        -0.041294946670798194,
+        -0.03878685561297524,
+        -0.039227853501527334,
+        -0.040649068875504166,
+        -0.04132194076464369
+      ],
+      "n": 10,
+      "mean": -0.040726200106124634,
+      "sd": 0.0010442816939819797,
+      "descriptive_t95_interval": [
+        -0.04147323422771185,
+        -0.03997916598453742
+      ],
+      "paired_bootstrap95_interval": [
+        -0.04130620528861566,
+        -0.04008661162950928
+      ]
+    },
+    {
+      "scope": "supported",
+      "pde": 0,
+      "mass": 20,
+      "metric": "upwind",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        0.013131889762761209,
+        0.011104518248266752,
+        0.013220478554635425,
+        0.01199381285708927,
+        0.012086138499727363,
+        0.01123170558567314,
+        0.014159082807932311,
+        0.014624924788781118,
+        0.013076232094844875,
+        0.013200057212977668
+      ],
+      "n": 10,
+      "mean": 0.012782884041268913,
+      "sd": 0.0011638810395463444,
+      "descriptive_t95_interval": [
+        0.011950293701880547,
+        0.013615474380657279
+      ],
+      "paired_bootstrap95_interval": [
+        0.012102946374652762,
+        0.01345813859491505
+      ]
+    },
+    {
+      "scope": "supported",
+      "pde": 4,
+      "mass": 0,
+      "metric": "refined",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        -0.01967169943145084,
+        -0.01756185279434379,
+        -0.017868048259834516,
+        -0.018129081821415267,
+        -0.018319385118984986,
+        -0.016956651427052986,
+        -0.017514299160489494,
+        -0.016925023120221115,
+        -0.017882884890904577,
+        -0.018473389861997584
+      ],
+      "n": 10,
+      "mean": -0.017930231588669517,
+      "sd": 0.0008022071383775237,
+      "descriptive_t95_interval": [
+        -0.018504096005141024,
+        -0.01735636717219801
+      ],
+      "paired_bootstrap95_interval": [
+        -0.018424002851564057,
+        -0.017486502664541857
+      ]
+    },
+    {
+      "scope": "supported",
+      "pde": 4,
+      "mass": 0,
+      "metric": "upwind",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        0.02153111040784357,
+        0.019801541267386105,
+        0.020573706100731927,
+        0.0201748620513144,
+        0.01891843442410744,
+        0.019437648824012346,
+        0.01971404490338899,
+        0.019703855490714448,
+        0.019255173314032245,
+        0.019872280490647737
+      ],
+      "n": 10,
+      "mean": 0.019898265727417923,
+      "sd": 0.0007353363287437982,
+      "descriptive_t95_interval": [
+        0.019372237806426936,
+        0.02042429364840891
+      ],
+      "paired_bootstrap95_interval": [
+        0.01949843296653082,
+        0.0203653158324798
+      ]
+    },
+    {
+      "scope": "supported",
+      "pde": 4,
+      "mass": 20,
+      "metric": "refined",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        -0.02113805471954399,
+        -0.020101463904182864,
+        -0.0205593705672895,
+        -0.021168756281312817,
+        -0.02103359155262504,
+        -0.020164477406134182,
+        -0.02023154736534464,
+        -0.019400393690097897,
+        -0.020383395159262102,
+        -0.02181877479439679
+      ],
+      "n": 10,
+      "mean": -0.02059998254401898,
+      "sd": 0.0006950619028266516,
+      "descriptive_t95_interval": [
+        -0.02109719987629542,
+        -0.02010276521174254
+      ],
+      "paired_bootstrap95_interval": [
+        -0.021008310541889764,
+        -0.02019649295385935
+      ]
+    },
+    {
+      "scope": "supported",
+      "pde": 4,
+      "mass": 20,
+      "metric": "upwind",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        0.022104066379442032,
+        0.021860907515541712,
+        0.02065902528789027,
+        0.022196099331240955,
+        0.020347246292571744,
+        0.020509748538231405,
+        0.0215988785736538,
+        0.021389675743953597,
+        0.02072689382896,
+        0.021218269306009258
+      ],
+      "n": 10,
+      "mean": 0.02126108107974948,
+      "sd": 0.0006769681990999077,
+      "descriptive_t95_interval": [
+        0.02077680720338887,
+        0.02174535495611009
+      ],
+      "paired_bootstrap95_interval": [
+        0.020859512757045503,
+        0.021656751892101173
+      ]
+    },
+    {
+      "scope": "holdout",
+      "pde": 0,
+      "mass": 0,
+      "metric": "refined",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        -0.04167379093059315,
+        -0.042075455142198334,
+        -0.0415978966242941,
+        -0.04132942644002447,
+        -0.041771545843201224,
+        -0.042046886952468665,
+        -0.041012324183846316,
+        -0.04001990680138648,
+        -0.041813111070388494,
+        -0.04108202944438802
+      ],
+      "n": 10,
+      "mean": -0.04144223734327893,
+      "sd": 0.0006183068045770902,
+      "descriptive_t95_interval": [
+        -0.041884547385952736,
+        -0.04099992730060513
+      ],
+      "paired_bootstrap95_interval": [
+        -0.04177136040642325,
+        -0.041048700432570626
+      ]
+    },
+    {
+      "scope": "holdout",
+      "pde": 0,
+      "mass": 0,
+      "metric": "upwind",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        0.014080270791115977,
+        0.012638366926270565,
+        0.01365073159511885,
+        0.014030547296966376,
+        0.014202348437811763,
+        0.012801349114307782,
+        0.014365010496424257,
+        0.015279952837842746,
+        0.013555746140934577,
+        0.01464492956206662
+      ],
+      "n": 10,
+      "mean": 0.013924925319885952,
+      "sd": 0.0008020504212757384,
+      "descriptive_t95_interval": [
+        0.013351173012075496,
+        0.014498677627696408
+      ],
+      "paired_bootstrap95_interval": [
+        0.013446804939528273,
+        0.014395838413205367
+      ]
+    },
+    {
+      "scope": "holdout",
+      "pde": 0,
+      "mass": 20,
+      "metric": "refined",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        -0.04095071093075944,
+        -0.042100584328129964,
+        -0.042095627416932194,
+        -0.04123057688833296,
+        -0.04283359187548842,
+        -0.04194562918413798,
+        -0.03940041302988543,
+        -0.03982835636610564,
+        -0.041245046091239905,
+        -0.04201533746013926
+      ],
+      "n": 10,
+      "mean": -0.041364587357115117,
+      "sd": 0.001075830415617367,
+      "descriptive_t95_interval": [
+        -0.04213419007459931,
+        -0.040594984639630925
+      ],
+      "paired_bootstrap95_interval": [
+        -0.041967060537552156,
+        -0.04070505612169024
+      ]
+    },
+    {
+      "scope": "holdout",
+      "pde": 0,
+      "mass": 20,
+      "metric": "upwind",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        0.013219681255855376,
+        0.011144153713993105,
+        0.013260203678583379,
+        0.012095071675700706,
+        0.01207639563113918,
+        0.011268391862923895,
+        0.014271002675127716,
+        0.014707458097470198,
+        0.01308856008163746,
+        0.013199652046364717
+      ],
+      "n": 10,
+      "mean": 0.012833057071879572,
+      "sd": 0.0011799436737251296,
+      "descriptive_t95_interval": [
+        0.011988976216203047,
+        0.013677137927556097
+      ],
+      "paired_bootstrap95_interval": [
+        0.012144872719633314,
+        0.013519172757696537
+      ]
+    },
+    {
+      "scope": "holdout",
+      "pde": 4,
+      "mass": 0,
+      "metric": "refined",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        -0.02007730579155268,
+        -0.01802224588949857,
+        -0.0183449499945449,
+        -0.01861688502058402,
+        -0.018721073022310464,
+        -0.017324758676804844,
+        -0.017968274966700077,
+        -0.01746965742175456,
+        -0.018326098988663376,
+        -0.018966618422199245
+      ],
+      "n": 10,
+      "mean": -0.018383786819461276,
+      "sd": 0.0007917047170706871,
+      "descriptive_t95_interval": [
+        -0.018950138256321337,
+        -0.017817435382601214
+      ],
+      "paired_bootstrap95_interval": [
+        -0.018868201544089074,
+        -0.01793906485276272
+      ]
+    },
+    {
+      "scope": "holdout",
+      "pde": 4,
+      "mass": 0,
+      "metric": "upwind",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        0.02190605979189872,
+        0.020088306689532844,
+        0.020891613346332157,
+        0.020547606883968696,
+        0.019187982901312243,
+        0.019744167507319624,
+        0.020026449301129484,
+        0.020049834262971397,
+        0.01954617897599611,
+        0.02016620137776575
+      ],
+      "n": 10,
+      "mean": 0.020215440103822705,
+      "sd": 0.0007625357367984685,
+      "descriptive_t95_interval": [
+        0.019669954898441012,
+        0.020760925309204398
+      ],
+      "paired_bootstrap95_interval": [
+        0.01979888128940513,
+        0.020699926658181086
+      ]
+    },
+    {
+      "scope": "holdout",
+      "pde": 4,
+      "mass": 20,
+      "metric": "refined",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        -0.021565761364989267,
+        -0.020582393415708916,
+        -0.0211550912943196,
+        -0.021708678483619022,
+        -0.021479624329664503,
+        -0.020568516340562743,
+        -0.020669358216134404,
+        -0.019999578134697278,
+        -0.020968216258196053,
+        -0.022315707511741494
+      ],
+      "n": 10,
+      "mean": -0.021101292534963328,
+      "sd": 0.0006812276429897427,
+      "descriptive_t95_interval": [
+        -0.0215886134339262,
+        -0.020613971636000455
+      ],
+      "paired_bootstrap95_interval": [
+        -0.021503671483081153,
+        -0.020708383856516407
+      ]
+    },
+    {
+      "scope": "holdout",
+      "pde": 4,
+      "mass": 20,
+      "metric": "upwind",
+      "direction": "refined-label minus upwind-label model",
+      "seed_deltas": [
+        0.022525214196538856,
+        0.022180255049845787,
+        0.021141237245143545,
+        0.022687979313571277,
+        0.020712005437082126,
+        0.020932177821585733,
+        0.02196002316826254,
+        0.02182144868299969,
+        0.021093931157210366,
+        0.02156689871677458
+      ],
+      "n": 10,
+      "mean": 0.02166211707890145,
+      "sd": 0.000684646911811238,
+      "descriptive_t95_interval": [
+        0.021172350182373692,
+        0.022151883975429207
+      ],
+      "paired_bootstrap95_interval": [
+        0.021259961717892843,
+        0.02206628182007917
+      ]
+    }
+  ],
+  "teacher_pde_interactions": [
+    {
+      "scope": "supported",
+      "mass": 0,
+      "direction": "PDE effect under refined labels minus PDE effect under upwind labels",
+      "seed_deltas": [
+        0.021387292937675446,
+        0.02380098826880214,
+        0.022865410751934833,
+        0.02239992922545995,
+        0.022870028187880195,
+        0.02437381616214939,
+        0.02276799607868838,
+        0.0224113830327256,
+        0.023137955365682143,
+        0.021953721291307175
+      ],
+      "n": 10,
+      "mean": 0.022796852130230524,
+      "sd": 0.0008580472013721697,
+      "descriptive_t95_interval": [
+        0.022183042139064975,
+        0.023410662121396072
+      ],
+      "paired_bootstrap95_interval": [
+        0.02230416801547055,
+        0.023317042566834673
+      ]
+    },
+    {
+      "scope": "supported",
+      "mass": 20,
+      "direction": "PDE effect under refined labels minus PDE effect under upwind labels",
+      "seed_deltas": [
+        0.019259134913535925,
+        0.021332757314979845,
+        0.02076737277447406,
+        0.01946354780178753,
+        0.0211572858060661,
+        0.021130469264664012,
+        0.018555308247630603,
+        0.019827459811429436,
+        0.020265673716242064,
+        0.0195031659702469
+      ],
+      "n": 10,
+      "mean": 0.020126217562105645,
+      "sd": 0.0009483352953135264,
+      "descriptive_t95_interval": [
+        0.01944781935941062,
+        0.02080461576480067
+      ],
+      "paired_bootstrap95_interval": [
+        0.01956842097692687,
+        0.0206807640331944
+      ]
+    },
+    {
+      "scope": "holdout",
+      "mass": 0,
+      "direction": "PDE effect under refined labels minus PDE effect under upwind labels",
+      "seed_deltas": [
+        0.021596485139040472,
+        0.024053209252699763,
+        0.023252946629749197,
+        0.02271254141944045,
+        0.02305047282089076,
+        0.02472212827566382,
+        0.02304404921714624,
+        0.022550249379631918,
+        0.023487012081725118,
+        0.022115411022188773
+      ],
+      "n": 10,
+      "mean": 0.023058450523817657,
+      "sd": 0.000905766782317819,
+      "descriptive_t95_interval": [
+        0.02241050400087177,
+        0.023706397046763545
+      ],
+      "paired_bootstrap95_interval": [
+        0.022536044685991585,
+        0.02360431963237196
+      ]
+    },
+    {
+      "scope": "holdout",
+      "mass": 20,
+      "direction": "PDE effect under refined labels minus PDE effect under upwind labels",
+      "seed_deltas": [
+        0.019384949565770176,
+        0.021518190912421048,
+        0.020940536122612593,
+        0.01952189840471394,
+        0.02135396754582392,
+        0.021377112843575238,
+        0.018731054813751025,
+        0.019828778231408363,
+        0.020276829833043852,
+        0.019699629948397766
+      ],
+      "n": 10,
+      "mean": 0.020263294822151792,
+      "sd": 0.0009797506477574312,
+      "descriptive_t95_interval": [
+        0.019562423430131964,
+        0.02096416621417162
+      ],
+      "paired_bootstrap95_interval": [
+        0.019694341083750126,
+        0.020841441991654813
+      ]
+    }
+  ],
+  "caution": "Seed is the replication unit; intervals are descriptive, not multiplicity-adjusted. All settings reported. Centre predictions are compared with common-grid cell averages; this observation-operator discrepancy is retained consistently across arms."
+}

@@ -1,6 +1,8 @@
+> Historical baseline/development record. The ten-seed controlled study is documented in [docs/CONTROLLED_STUDY_V060.md](docs/CONTROLLED_STUDY_V060.md); its settings and results supersede three-seed comparative claims below. The app retains the declared baseline checkpoint.
+
 # Version 5: transport definition and verification protocol
 
-This is a synthetic numerical verification experiment, not a calibrated river forecast. The manuscript and version-1 outputs do not describe this revised method. No field data are claimed.
+This is a synthetic numerical verification experiment, not a calibrated river forecast. The schema-5 baseline replaces the incompatible version-1 outputs; the current manuscript distinguishes this baseline from the controlled-study extension. No field data are claimed.
 
 ## Common physical problem
 

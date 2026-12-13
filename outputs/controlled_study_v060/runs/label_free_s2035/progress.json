@@ -1,0 +1,17 @@
+{
+  "adam": "outputs/controlled_study_v060/runs/label_free_s2035/adam.pt",
+  "completed_refinements": [
+    {
+      "id": "label_free_s2035",
+      "teacher": "none",
+      "pde": 4,
+      "seed": 2035,
+      "label_free": true,
+      "mass": 0,
+      "budget": 300,
+      "checkpoint": "outputs/controlled_study_v060/runs/label_free_s2035/mass0_budget300.pt",
+      "sha256": "d3d4560cc4d5b16987a04e953fb7de69250aa14e8ee99edbff8d4a78cd671d34",
+      "reused_legacy": false
+    }
+  ]
+}
